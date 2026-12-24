@@ -29,6 +29,8 @@ Antes de cada commit:
 
     python scripts/verificar.py
 
+Após alterar o CSS ou o JavaScript, acrescente `--atualizar` ao comando, para que os navegadores carreguem a nova versão.
+
 Este repositório é público. Não inclua gabaritos, provas, dados de parceiros ou dados de alunos.
 
 ## Crédito

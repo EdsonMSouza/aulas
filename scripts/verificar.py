@@ -1,4 +1,10 @@
-"""Confere o site antes do commit. Uso: python scripts/verificar.py"""
+"""Confere o site antes do commit. Uso: python scripts/verificar.py
+
+Depois de alterar css/aulas.css ou js/aulas.js, use antes:
+    python scripts/verificar.py --atualizar
+Isso muda a versão nos links (?v=...), para que o navegador não use a cópia antiga.
+"""
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -9,6 +15,22 @@ erros = []
 
 paginas = [RAIZ / "index.html"] + [p for d in ("pages",) + PASTAS for p in sorted((RAIZ / d).glob("*.html"))]
 modulo = (RAIZ / "pages" / "modulo.html").read_text(encoding="utf-8")
+
+# A versão nos links acompanha o conteúdo do CSS e do JavaScript.
+versoes = {}
+for arq in ("css/aulas.css", "js/aulas.js"):
+    dados = (RAIZ / arq).read_bytes().replace(b"\r\n", b"\n")
+    versoes[arq] = hashlib.sha256(dados).hexdigest()[:8]
+for p in paginas + sorted((RAIZ / "modelos").glob("*.html")):
+    original = p.read_bytes().decode("utf-8")
+    novo = original
+    for arq, v in versoes.items():
+        novo = re.sub(re.escape(arq) + r'(\?v=\w+)?"', f'{arq}?v={v}"', novo)
+    if novo != original:
+        if "--atualizar" in sys.argv:
+            p.write_bytes(novo.encode("utf-8"))
+        else:
+            erros.append(f"{p.relative_to(RAIZ).as_posix()}: versão desatualizada, execute com --atualizar")
 
 # Cada aula tem os três documentos e aparece na página do módulo.
 aulas = {p.name for d in PASTAS for p in (RAIZ / d).glob("aula-*.html")}
@@ -27,6 +49,7 @@ for p in paginas:
         if re.match(r"(https?:|data:|mailto:)", alvo):
             continue
         arq, _, ancora = alvo.partition("#")
+        arq = arq.split("?")[0]
         if arq and not (p.parent / arq).exists():
             erros.append(f"{nome}: link quebrado para {alvo}")
         if not arq and ancora and ancora not in ids:

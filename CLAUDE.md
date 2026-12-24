@@ -31,6 +31,7 @@ Páginas HTML estáticas em português do Brasil, publicadas no GitHub Pages. N�
 - Mostre uma imagem para aprovação antes de mudar o visual.
 
 ## Regras técnicas
+- Depois de alterar `css/aulas.css` ou `js/aulas.js`, execute `python scripts/verificar.py --atualizar`. Sem isso, quem já visitou o site pode ver páginas novas com o estilo antigo.
 - Use apenas as classes de `css/aulas.css`. Não crie estilos dentro das páginas.
 - A versão do .NET fica em `js/aulas.js`. Nas páginas, use `<span data-net></span>`.
 - Links internos são relativos.
