@@ -14,6 +14,7 @@ Site de aulas criado por Edson Melo de Souza para o Inteli. É composto por pág
 | `planos/aula-NN.html` | Plano de ensino |
 | `dados/` | Bases simuladas, publicadas com o site |
 | `modelos/` | Ponto de partida dos três documentos |
+| `images/logo.png` | Logo do Inteli |
 | `css/aulas.css`, `js/aulas.js` | Aparência e comportamento comuns |
 | `scripts/verificar.py` | Conferência antes do commit |
 | `CLAUDE.md` | Regras para criar aulas com o agente |

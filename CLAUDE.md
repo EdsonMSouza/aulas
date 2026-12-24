@@ -25,6 +25,11 @@ Páginas HTML estáticas em português do Brasil, publicadas no GitHub Pages. N�
 ## Crédito obrigatório
 - Edson Melo de Souza é o criador do site. O crédito ao Prof. Afonso Brandão, com link para o acervo dele, permanece no rodapé de todas as páginas e na capa dos slides. Não o remova.
 
+## Visual
+- Estilo geek, mas sóbrio: títulos em fonte monoespaçada, cabeçalho roxo com malha de pontos (`cab heroi`) e códigos em bloco escuro.
+- A barra `tempo` resume os 120 minutos. A soma dos valores de `--m` deve ser 120.
+- Mostre uma imagem para aprovação antes de mudar o visual.
+
 ## Regras técnicas
 - Use apenas as classes de `css/aulas.css`. Não crie estilos dentro das páginas.
 - A versão do .NET fica em `js/aulas.js`. Nas páginas, use `<span data-net></span>`.
@@ -32,5 +37,5 @@ Páginas HTML estáticas em português do Brasil, publicadas no GitHub Pages. N�
 
 ## Limites
 - O repositório é público. Nunca inclua gabaritos, provas, dados de parceiros ou dados de alunos.
-- Não use logotipos sem autorização confirmada.
+- O logo do Inteli fica em `images/logo.png`. Mantenha cores e proporções originais, sempre sobre fundo claro. Não acrescente outros logotipos sem autorização confirmada.
 - Não faça commit ou push sem autorização.
