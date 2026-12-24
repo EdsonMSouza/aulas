@@ -30,6 +30,7 @@ Páginas HTML estáticas em português do Brasil, publicadas no GitHub Pages. N�
 - Layout de periódico acadêmico: títulos em Source Serif 4, texto em Source Sans 3, fios pretos, vermelho escuro nos destaques e azul ardósia em figuras e códigos.
 - O layout é próprio. Não o aproxime do site do Prof. Afonso Brandão.
 - A barra `tempo` resume os 120 minutos. A soma dos valores de `--m` deve ser 120.
+- O nome do professor aparece em tamanho discreto (até 34 px) na página inicial e na página Professor.
 - Slides ocupam a tela toda. Use `passos`, `gantt`, `corpo` com `c2`, `c3` ou `c73`, `ct` (quadro), `grande`, tabela ou código. Não deixe listas soltas no alto do slide.
 - Mostre uma imagem para aprovação antes de mudar o visual.
 
