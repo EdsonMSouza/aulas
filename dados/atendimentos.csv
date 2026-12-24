@@ -1,0 +1,493 @@
+﻿id_atendimento;data_abertura;data_fechamento;unidade;canal;categoria;prioridade;status;tempo_resposta_min;satisfacao;contato_email
+AT1305;2026-08-08;2026-08-16;Sul;E-mail;Entrega;Média;Concluído;236;4;cliente259@example.com
+AT1093;2026-07-13;2026-07-21;Sul;Presencial;Financeiro;Alta;Concluído;194;4;cliente110@example.com
+AT1056;2026-10-15;;Sul;Telefone;Suporte técnico;Baixa;Em andamento;74;;cliente162@example.com
+AT1095;2026-08-14;2026-08-14;Centro;Presencial;Entrega;Alta;Concluído;83;3;cliente191@example.com
+AT1433;2026-09-31;2026-10-02;Leste;E-mail;Financeiro;Baixa;Concluído;127;3;cliente060@example.com
+AT1194;2026-10-12;2026-10-13;Norte;Telefone;Financeiro;Média;Concluído;153;1;cliente138@example.com
+AT1055;2026-09-28;2026-10-06;Sul;E-mail;Entrega;Alta;Concluído;167;1;cliente300@example.com
+AT1057;2026-07-22;2026-07-22;Norte;Chat;Financeiro;Baixa;Concluído;209;3;cliente248@example.com
+AT1331;2026-07-16;2026-07-26;Sul;Telefone;Financeiro;Baixa;Concluído;115;5;cliente017@example.com
+AT1397;2026-10-01;2026-10-06;Centro;Telefone;Finaceiro;Baixa;Concluído;63;5;cliente203@example.com
+AT1271;2026-07-20;2026-07-23;Norte;Telefone;Acesso;Alta;Concluído;94;5;cliente153@example.com
+AT1144;2026-08-04;2026-08-07;Leste;Presencial;Entrega;Alta;Concluído;71;4;cliente036@example.com
+AT1119;2026-07-12;;Sul;E-mail;Cadastro;Baixa;Cancelado;102;;cliente169@example.com
+AT1160;2026-08-14;2026-08-24;Centro;E-mail;Cadastro;Baixa;Concluído;136;2;cliente081@example.com
+AT1463;2026-11-15;2026-11-26;Leste;Presencial;Entrega;Baixa;Concluído;233;3;cliente221@example.com
+AT1477;2026-08-14;;Leste;Presencial;Suporte técnico;Baixa;Cancelado;106;;cliente195@example.com
+AT1026;2026-07-10;2026-07-13;Sul;E-mail;Acesso;Baixa;Concluído;221;4;cliente294@example.com
+AT1103;2026-08-18;2026-08-26;Sul;E-mail;Financeiro;Baixa;Concluído;222;4;cliente230@example.com
+AT1327;2026-07-07;2026-07-07;Leste;Chat;Suporte técnico;Média;Concluído;184;5;cliente031@example.com
+AT1471;2026-11-01;2026-11-01;Centro;Telefone;Acesso;Média;Concluído;104;3;cliente107@example.com
+AT1370;2026-07-19;2026-07-25;Centro;Presencial;Suporte técnico;Média;Concluído;185;;cliente095@example.com
+AT1171;2026-09-24;2026-09-27;Centro;Presencial;financeiro;Alta;Concluído;164;1;cliente087@example.com
+AT1158;2026-08-01;2026-08-02;Centro;Telefone;Acesso;Baixa;Concluído;96;4;cliente274@example.com
+AT1150;2026-09-11;2026-09-14;Centro;E-mail;Entrega;Baixa;Concluído;11;10;cliente154@example.com
+AT1232;2026-09-04;;Sul;Telefone;Acesso;Alta;Cancelado;240;;cliente138@example.com
+AT1259;2026-11-15;;Leste;E-mail;Suporte técnico;Média;Em andamento;177;;cliente026@example.com
+AT1211;2026-08-04;2026-08-07;Leste;E-mail;Cadastro;Média;Concluído;107;4;cliente135@example.com
+AT1294;2026-10-26;2026-10-31;Leste;Presencial;Suporte técnico;Alta;Concluído;105;2;cliente009@example.com
+AT1015;2026-10-06;;Norte;Presencial;Entrega;Baixa;Em andamento;183;;cliente046@example.com
+AT1261;2026-08-05;2026-08-05;Leste;Telefone;Cadastro;Média;Concluído;48;5;cliente065@example.com
+AT1034;2026-09-06;2026-09-17;Leste;Telefone;Entrega;Baixa;Concluído;208;4;cliente247@example.com
+AT1394;2026-09-07;2026-09-07;Sul;Telefone;Suporte técnico;Baixa;Concluído;210;1;cliente072@example.com
+AT1172;2026-10-19;2026-10-24;Norte;Presencial;Acesso;Baixa;Concluído;213;4;cliente227@example.com
+AT1256;2026-07-18;2026-07-23;Centro;Presencial;Acesso;Alta;Concluído;42;4;cliente053@example.com
+AT1143;2026-08-25;;Sul;Chat;Financeiro;Baixa;Cancelado;201;;cliente220@example.com
+AT1114;2026-07-14;2026-07-19;Norte;Chat;Cadastro;Baixa;Concluído;65;;cliente185@example.com
+AT1053;2026-11-17;2026-11-25;Centro;E-mail;Suporte técnico;Média;Concluído;61;4;cliente120@example.com
+AT1061;2026-08-24;2026-09-03;Norte;E-mail;Finaceiro;Baixa;Concluído;85;4;cliente191@example.com
+AT1046;2026-10-17;;Leste;E-mail;Acesso;Alta;Em andamento;151;;cliente031@example.com
+AT1029;2026-08-22;2026-08-31;Centro;Telefone;Cadastro;Baixa;Concluído;192;4;cliente300@example.com
+AT1078;2026-07-17;2026-07-19;Centro;Presencial;Financeiro;Alta;Concluído;151;5;cliente052@example.com
+AT1142;2026-07-07;2026-07-13;Sul;E-mail;Acesso;Baixa;Concluído;26;4;cliente242@example.com
+AT1191;2026-08-30;2026-09-06;Leste;Chat;Suporte técnico;Média;Concluído;110;;cliente167@example.com
+AT1139;2026-08-05;2026-08-14;Norte;Presencial;financeiro;Média;Concluído;165;5;cliente284@example.com
+AT1324;2026-08-11;2026-08-11;Leste;Presencial;financeiro;Média;Concluído;179;4;cliente176@example.com
+AT1087;2026-10-09;2026-10-09;Sul;E-mail;Financeiro;Baixa;Concluído;175;4;cliente079@example.com
+AT1031;2026-07-17;2026-07-17;Leste;Chat;Acesso;Alta;Concluído;111;5;cliente073@example.com
+AT1107;2026-11-15;2026-11-20;Leste;E-mail;Entrega;Baixa;Concluído;66;4;cliente145@example.com
+AT1480;2026-07-19;2026-07-25;Leste;Chat;Suporte técnico;Baixa;Concluído;111;5;cliente293@example.com
+AT1164;2026-07-31;2026-08-04;Leste;Presencial;Acesso;Alta;Concluído;168;3;cliente090@example.com
+AT1128;2026-10-21;2026-10-31;Norte;E-mail;Suporte técnico;Baixa;Concluído;240;3;cliente083@example.com
+AT1249;2026-10-13;2026-10-24;Centro;Chat;Finaceiro;Média;Concluído;240;4;cliente188@example.com
+AT1262;2026-10-05;2026-10-12;Norte;Telefone;Entrega;Alta;Concluído;132;5;cliente232@example.com
+AT1417;2026-11-13;2026-11-22;Centro;Presencial;Cadastro;Baixa;Concluído;45;;cliente266@example.com
+AT1224;2026-07-11;;Norte;Telefone;Acesso;Baixa;Em andamento;95;;cliente237@example.com
+AT1116;2026-07-29;2026-08-02;Centro;Telefone;financeiro;Baixa;Concluído;88;4;cliente159@example.com
+AT1409;2026-07-11;2026-07-15;Sul;Presencial;Finaceiro;Baixa;Concluído;49;4;cliente154@example.com
+AT1169;2026-08-14;;Centro;Telefone;Entrega;Baixa;Em andamento;187;;cliente019@example.com
+AT1051;2026-07-17;;Sul;Presencial;Financeiro;Média;Em andamento;199;;cliente056@example.com
+AT1330;2026-09-06;;Norte;Presencial;Cadastro;Baixa;Em andamento;117;;cliente243@example.com
+AT1230;2026-10-28;2026-11-01;Leste;Telefone;Financeiro;Baixa;Concluído;33;5;cliente285@example.com
+AT1351;2026-07-14;;Norte;Presencial;Entrega;Média;Cancelado;237;;cliente256@example.com
+AT1415;2026-10-30;;Leste;Presencial;Suporte técnico;Alta;Em andamento;41;;cliente140@example.com
+AT1226;2026-08-16;2026-08-21;Sul;E-mail;Financeiro;Baixa;Concluído;27;3;cliente056@example.com
+AT1457;2026-11-06;2026-11-14;Sul;E-mail;Financeiro;Alta;Concluído;235;1;cliente006@example.com
+AT1302;2026-07-18;2026-07-22;Centro;Chat;Entrega;Baixa;Concluído;178;4;cliente202@example.com
+AT1153;2026-08-14;2026-08-22;Centro;Telefone;Suporte técnico;Baixa;Concluído;65;2;cliente046@example.com
+AT1123;2026-07-20;;Centro;Presencial;Entrega;Alta;Em andamento;21;;cliente093@example.com
+AT1458;2026-08-30;2026-09-07;Leste;Presencial;Financeiro;Baixa;Concluído;162;5;cliente040@example.com
+AT1013;2026-10-11;2026-10-22;Norte;Chat;Financeiro;Média;Concluído;111;;cliente078@example.com
+AT1007;2026-07-19;2026-07-26;Leste;Chat;Cadastro;Média;Concluído;213;3;cliente097@example.com
+AT1094;2026-09-19;2026-09-19;Sul;Chat;Cadastro;Alta;Concluído;129;1;cliente072@example.com
+AT1044;2026-08-17;2026-08-28;Sul;Telefone;Cadastro;Baixa;Concluído;93;5;cliente210@example.com
+AT1187;2026-11-25;2026-11-30;Sul;Chat;Cadastro;Média;Concluído;132;3;cliente272@example.com
+AT1040;2026-09-01;2026-09-03;Norte;E-mail;financeiro;Alta;Concluído;46;3;cliente028@example.com
+AT1213;2026-10-20;2026-10-26;Leste;E-mail;Acesso;Baixa;Concluído;223;4;cliente177@example.com
+AT1358;2026-10-28;2026-10-28;Sul;Presencial;Entrega;Baixa;Concluído;88;4;cliente071@example.com
+AT1017;2026-10-18;2026-10-25;Norte;Presencial;Suporte técnico;Alta;Concluído;13;4;cliente028@example.com
+AT1406;2026-10-17;2026-10-28;Norte;Chat;Cadastro;Alta;Concluído;10;5;cliente155@example.com
+AT1384;2026-11-10;2026-11-11;Leste;Chat;Acesso;Baixa;Concluído;228;3;cliente227@example.com
+AT1272;2026-09-18;2026-09-25;Sul;E-mail;Acesso;Média;Concluído;25;5;cliente073@example.com
+AT1428;2026-11-09;2026-11-11;Norte;E-mail;Cadastro;Baixa;Concluído;201;3;cliente044@example.com
+AT1104;2026-10-07;2026-10-12;Norte;E-mail;Acesso;Média;Concluído;71;4;cliente096@example.com
+AT1363;2026-11-13;2026-11-18;Norte;Chat;Suporte técnico;Baixa;Concluído;22;3;cliente002@example.com
+AT1081;2026-10-07;;Sul;Presencial;Cadastro;Média;Em andamento;203;;cliente032@example.com
+AT1454;2026-08-04;2026-08-15;Centro;E-mail;Acesso;Alta;Concluído;160;5;cliente180@example.com
+AT1387;2026-10-05;2026-10-08;Sul;E-mail;Financeiro;Baixa;Concluído;62;;cliente281@example.com
+AT1141;2026-08-12;2026-08-23;Sul;Telefone;Suporte técnico;Baixa;Concluído;65;4;cliente030@example.com
+AT1327;2026-07-07;2026-07-07;Leste;Chat;Suporte técnico;Média;Concluído;184;5;cliente031@example.com
+AT1045;2026-07-28;;Centro;Presencial;Acesso;Média;Em andamento;78;;cliente161@example.com
+AT1315;2026-11-15;2026-11-17;Leste;Telefone;Suporte técnico;Média;Concluído;201;3;cliente251@example.com
+AT1113;2026-09-24;2026-10-01;Norte;Presencial;Cadastro;Alta;Concluído;26;4;cliente255@example.com
+AT1339;2026-08-05;2026-08-14;Centro;Telefone;Cadastro;Média;Concluído;145;3;cliente218@example.com
+AT1239;2026-09-01;2026-09-05;Sul;Chat;Financeiro;Baixa;Concluído;233;2;cliente117@example.com
+AT1392;2026-10-22;;Norte;Telefone;Financeiro;Baixa;Em andamento;156;;cliente157@example.com
+AT1432;2026-07-13;;Centro;E-mail;Cadastro;Alta;Em andamento;23;;cliente287@example.com
+AT1097;2026-07-27;2026-08-03;Norte;Chat;Financeiro;Média;Concluído;199;;cliente114@example.com
+AT1375;2026-11-22;2026-12-03;Leste;Telefone;Entrega;Alta;Concluído;103;5;cliente014@example.com
+AT1182;2026-10-02;2026-10-06;Leste;Telefone;Cadastro;Baixa;Concluído;149;5;cliente102@example.com
+AT1464;2026-07-21;;Norte;E-mail;Cadastro;Baixa;Em andamento;25;;cliente295@example.com
+AT1328;2026-10-08;2026-10-14;Centro;Chat;Acesso;Baixa;Concluído;47;5;cliente233@example.com
+AT1199;2026-08-14;2026-08-14;Norte;Presencial;Financeiro;Baixa;Concluído;-19;5;cliente143@example.com
+AT1014;2026-11-17;2026-11-21;Norte;E-mail;Cadastro;Média;Concluído;239;4;cliente222@example.com
+AT1131;2026-09-05;2026-09-15;Leste;Presencial;Acesso;Alta;Concluído;195;5;cliente056@example.com
+AT1459;2026-09-11;2026-09-15;Centro;E-mail;Suporte técnico;Baixa;Concluído;55;3;cliente134@example.com
+AT1298;2026-10-12;2026-10-22;Centro;Presencial;Cadastro;Baixa;Concluído;55;3;cliente199@example.com
+AT1364;2026-09-12;;Centro;Presencial;Financeiro;Baixa;Em andamento;187;;cliente253@example.com
+AT1269;2026-07-06;;Norte;Chat;Suporte técnico;Baixa;Cancelado;21;;cliente143@example.com
+AT1157;2026-07-31;2026-08-10;Sul;E-mail;Financeiro;Baixa;Concluído;156;3;cliente257@example.com
+AT1130;2026-07-21;2026-07-27;Norte;E-mail;Cadastro;Baixa;Concluído;105;4;cliente156@example.com
+AT1023;2026-10-05;2026-10-13;Leste;Telefone;Acesso;Baixa;Concluído;22;5;cliente205@example.com
+AT1295;2026-10-18;2026-10-28;Centro;Presencial;Suporte técnico;Baixa;Concluído;138;5;cliente273@example.com
+AT1300;2026-09-07;2026-09-08;Sul;Chat;Financeiro;Média;Concluído;84;;cliente019@example.com
+AT1212;2026-07-12;2026-07-12;Leste;Telefone;Financeiro;Baixa;Concluído;192;3;cliente059@example.com
+AT1062;2026-07-09;;Norte;E-mail;Entrega;Média;Em andamento;170;;cliente064@example.com
+AT1317;2026-07-31;2026-08-04;Centro;Presencial;Suporte técnico;Baixa;Concluído;54;2;cliente113@example.com
+AT1109;2026-11-09;2026-11-17;Norte;E-mail;Financeiro;Média;Concluído;212;3;cliente294@example.com
+AT1205;2026-07-28;2026-07-29;Norte;Telefone;Financeiro;Baixa;Concluído;105;2;cliente289@example.com
+AT1411;2026-13-05;2026-08-19;Centro;Telefone;Acesso;Baixa;Concluído;81;3;cliente171@example.com
+AT1280;2026-08-06;2026-08-09;Sul;Telefone;Acesso;Alta;Concluído;227;3;cliente147@example.com
+AT1423;2026-07-22;2026-07-29;Leste;Presencial;Acesso;Média;Concluído;224;5;cliente300@example.com
+AT1066;2026-09-22;2026-09-30;Norte;Presencial;Financeiro;Média;Concluído;22;5;cliente258@example.com
+AT1437;2026-08-07;2026-08-17;Norte;E-mail;Financeiro;Baixa;Concluído;64;3;cliente222@example.com
+AT1125;2026-09-13;2026-09-20;Centro;E-mail;Suporte técnico;Média;Concluído;122;2;cliente165@example.com
+AT1292;2026-10-24;2026-10-29;Centro;E-mail;Entrega;Média;Concluído;175;3;cliente183@example.com
+AT1079;2026-09-26;2026-10-03;Centro;Presencial;Cadastro;Baixa;Concluído;151;2;cliente248@example.com
+AT1217;2026-11-09;2026-11-15;Leste;Presencial;Suporte técnico;Baixa;Concluído;15;5;cliente071@example.com
+AT1278;2026-07-18;2026-07-28;Leste;Telefone;Suporte técnico;Alta;Concluído;105;3;cliente076@example.com
+AT1215;2026-07-18;2026-07-12;Leste;Chat;Entrega;Baixa;Concluído;58;4;cliente133@example.com
+AT1255;2026-10-06;2026-10-11;Norte;E-mail;Cadastro;Baixa;Concluído;69;4;cliente098@example.com
+AT1369;2026-09-22;;Norte;Presencial;Entrega;Baixa;Em andamento;231;;cliente035@example.com
+AT1059;2026-11-25;2026-12-02;Centro;Chat;Suporte técnico;Média;Concluído;102;3;cliente084@example.com
+AT1413;2026-11-02;2026-11-12;Norte;Presencial;Suporte técnico;Média;Concluído;107;1;cliente208@example.com
+AT1474;2026-10-22;2026-10-23;Sul;Telefone;Entrega;Baixa;Concluído;236;5;cliente020@example.com
+AT1032;2026-11-01;;Centro;Presencial;Suporte técnico;Alta;Cancelado;233;;cliente283@example.com
+AT1065;2026-09-23;2026-09-29;Norte;Presencial;Entrega;Média;Concluído;87;5;cliente088@example.com
+AT1041;2026-11-09;2026-11-12;Leste;Chat;Suporte técnico;Baixa;Concluído;67;1;cliente287@example.com
+AT1296;2026-11-19;2026-11-20;Leste;E-mail;Cadastro;Baixa;Concluído;41;5;cliente188@example.com
+AT1111;2026-08-03;2026-08-04;Leste;Telefone;Financeiro;Alta;Concluído;84;5;cliente228@example.com
+AT1218;2026-08-20;;Leste;Presencial;Cadastro;Alta;Em andamento;82;;cliente070@example.com
+AT1175;2026-09-09;2026-09-10;Sul;Telefone;financeiro;Baixa;Concluído;120;4;cliente114@example.com
+AT1286;2026-08-16;2026-08-24;Norte;Telefone;Financeiro;Média;Concluído;70;5;cliente191@example.com
+AT1167;2026-08-13;2026-08-17;Norte;Telefone;Cadastro;Média;Concluído;123;4;cliente025@example.com
+AT1235;2026-09-23;2026-09-27;Sul;Presencial;Acesso;Média;Concluído;219;3;cliente276@example.com
+AT1022;2026-10-07;;Sul;Telefone;Entrega;Baixa;Cancelado;205;;cliente282@example.com
+AT1073;2026-07-04;;Norte;E-mail;Entrega;Média;Em andamento;45;;cliente131@example.com
+AT1039;2026-07-28;;Sul;Chat;Cadastro;Média;Em andamento;154;;cliente273@example.com
+AT1346;2026-13-05;2026-07-31;Sul;Chat;Entrega;Alta;Concluído;114;1;cliente245@example.com
+AT1412;2026-07-26;;Sul;Chat;Entrega;Baixa;Cancelado;151;;cliente091@example.com
+AT1372;2026-09-11;;Centro;E-mail;Cadastro;Média;Cancelado;202;;cliente200@example.com
+AT1010;2026-09-03;;Norte;E-mail;Suporte técnico;Média;Cancelado;197;;cliente122@example.com
+AT1214;2026-09-20;;Norte;Presencial;Cadastro;Média;Cancelado;13;;cliente297@example.com
+AT1208;2026-08-21;;Leste;Chat;Cadastro;Baixa;Em andamento;113;;cliente077@example.com
+AT1132;2026-07-31;2026-08-09;Norte;Telefone;Suporte técnico;Baixa;Concluído;207;3;cliente086@example.com
+AT1376;2026-11-06;2026-11-08;Centro;Telefone;Suporte técnico;Média;Concluído;103;5;cliente160@example.com
+AT1367;2026-08-25;2026-09-01;Sul;Telefone;Acesso;Baixa;Concluído;101;4;cliente162@example.com
+AT1234;2026-11-09;2026-11-13;Leste;E-mail;Entrega;Baixa;Concluído;17;4;cliente280@example.com
+AT1148;2026-09-02;;Sul;E-mail;Entrega;Média;Cancelado;45;;cliente298@example.com
+AT1442;2026-09-11;2026-09-22;Leste;Telefone;Financeiro;Baixa;Concluído;174;5;cliente085@example.com
+AT1028;2026-10-27;2026-11-02;Norte;Presencial;Cadastro;Baixa;Concluído;37;5;cliente281@example.com
+AT1325;2026-07-04;2026-07-15;Centro;Chat;Acesso;Alta;Concluído;39;5;cliente247@example.com
+AT1138;2026-11-12;2026-11-18;Centro;Telefone;Entrega;Baixa;Concluído;134;3;cliente210@example.com
+AT1347;2026-07-29;2026-08-07;Norte;Chat;Suporte técnico;Baixa;Concluído;64;5;cliente103@example.com
+AT1140;2026-08-27;2026-09-07;Centro;E-mail;Entrega;Baixa;Concluído;132;2;cliente274@example.com
+AT1106;2026-10-24;2026-10-31;Centro;Presencial;Cadastro;Baixa;Concluído;9;3;cliente044@example.com
+AT1383;2026-07-14;;Centro;Chat;Entrega;Baixa;Em andamento;66;;cliente143@example.com
+AT1250;2026-07-02;2026-07-13;Leste;Presencial;Cadastro;Baixa;Concluído;238;5;cliente135@example.com
+AT1074;2026-09-22;2026-09-22;Leste;Telefone;Financeiro;Média;Concluído;153;3;cliente134@example.com
+AT1253;2026-08-07;2026-08-09;Sul;Presencial;Cadastro;Baixa;Concluído;181;;cliente099@example.com
+AT1251;2026-10-18;2026-10-26;Centro;Chat;Financeiro;Baixa;Concluído;19;5;cliente296@example.com
+AT1137;2026-07-20;;Leste;Chat;Cadastro;Alta;Em andamento;208;;cliente026@example.com
+AT1395;2026-07-12;2026-07-05;Sul;E-mail;Entrega;Alta;Concluído;152;5;cliente098@example.com
+AT1036;2026-10-04;;Leste;Chat;Entrega;Baixa;Cancelado;16;;cliente007@example.com
+AT1133;2026-09-28;2026-10-01;Sul;E-mail;Acesso;Baixa;Concluído;72;3;cliente109@example.com
+AT1069;2026-09-27;2026-10-07;Leste;Telefone;Finaceiro;Média;Concluído;179;5;cliente054@example.com
+AT1154;2026-11-23;2026-11-30;Leste;E-mail;Acesso;Baixa;Concluído;139;3;cliente063@example.com
+AT1258;2026-11-04;2026-11-12;Sul;Presencial;Suporte técnico;Média;Concluído;113;3;cliente242@example.com
+AT1326;2026-08-31;2026-09-06;Centro;E-mail;Cadastro;Média;Concluído;56;4;cliente207@example.com
+AT1314;2026-10-04;2026-10-12;Centro;Presencial;Acesso;Média;Concluído;236;5;cliente074@example.com
+AT1470;2026-10-28;;Centro;Telefone;Suporte técnico;Baixa;Cancelado;71;;cliente292@example.com
+AT1192;2026-10-11;2026-10-14;Sul;E-mail;Financeiro;Baixa;Concluído;112;3;cliente199@example.com
+AT1151;2026-07-22;2026-07-23;Sul;Telefone;Suporte técnico;Baixa;Concluído;36;5;cliente109@example.com
+AT1176;2026-10-14;2026-10-16;Sul;Telefone;Entrega;Média;Concluído;57;4;cliente114@example.com
+AT1320;2026-07-29;2026-07-29;Leste;Presencial;Suporte técnico;Baixa;Concluído;136;5;cliente047@example.com
+AT1088;2026-11-13;2026-11-09;Norte;Presencial;Acesso;Média;Concluído;88;5;cliente062@example.com
+AT1308;2026-09-11;2026-09-15;Norte;Presencial;Cadastro;Média;Concluído;229;4;cliente047@example.com
+AT1273;2026-10-08;2026-10-15;Sul;Chat;Suporte técnico;Baixa;Concluído;124;3;cliente205@example.com
+AT1025;2026-07-19;2026-07-19;Norte;Presencial;Entrega;Média;Concluído;110;1;cliente040@example.com
+AT1193;2026-07-28;2026-07-29;Leste;Chat;Financeiro;Alta;Concluído;183;2;cliente031@example.com
+AT1168;2026-07-30;2026-08-02;Leste;Telefone;Cadastro;Média;Concluído;183;3;cliente067@example.com
+AT1090;2026-11-05;2026-11-07;Centro;Telefone;Cadastro;Alta;Concluído;50;4;cliente070@example.com
+AT1390;2026-07-01;2026-07-03;Leste;Presencial;Entrega;Média;Concluído;234;5;cliente187@example.com
+AT1356;2026-09-17;;Leste;Chat;Acesso;Baixa;Cancelado;193;;cliente069@example.com
+AT1322;2026-10-19;2026-10-27;Leste;Telefone;Entrega;Média;Concluído;139;3;cliente057@example.com
+AT1126;2026-08-30;2026-08-31;Norte;E-mail;Entrega;Baixa;Concluído;75;3;cliente159@example.com
+AT1426;2026-09-13;;Norte;Presencial;Financeiro;Alta;Em andamento;201;;cliente037@example.com
+AT1407;2026-10-01;;Centro;E-mail;Acesso;Baixa;Em andamento;85;;cliente125@example.com
+AT1448;2026-09-14;;Leste;Telefone;Financeiro;Baixa;Em andamento;119;;cliente125@example.com
+AT1281;2026-10-04;2026-10-04;Norte;E-mail;Financeiro;Baixa;Concluído;143;7;cliente231@example.com
+AT1398;2026-11-09;;Centro;Telefone;Cadastro;Baixa;Em andamento;105;;cliente017@example.com
+AT1035;2026-09-31;2026-11-18;Norte;Presencial;Suporte técnico;Baixa;Concluído;231;1;cliente154@example.com
+AT1340;2026-09-07;;Leste;Telefone;Financeiro;Alta;Em andamento;164;;cliente289@example.com
+AT1275;2026-09-21;2026-09-21;Leste;E-mail;Cadastro;Baixa;Concluído;24;4;cliente157@example.com
+AT1465;2026-11-11;2026-11-20;Norte;Telefone;Entrega;Baixa;Concluído;69;4;cliente083@example.com
+AT1227;2026-08-14;2026-08-21;Norte;E-mail;Suporte técnico;Baixa;Concluído;144;4;cliente045@example.com
+AT1177;2026-11-18;2026-11-27;Leste;Chat;Suporte técnico;Baixa;Concluído;99;4;cliente075@example.com
+AT1438;2026-09-15;2026-09-17;Centro;E-mail;Entrega;Alta;Concluído;73;5;cliente079@example.com
+AT1163;2026-09-30;2026-10-09;Centro;Presencial;Entrega;Baixa;Concluído;180;5;cliente210@example.com
+AT1373;2026-10-02;;Centro;E-mail;Acesso;Média;Em andamento;71;;cliente215@example.com
+AT1265;2026-08-23;2026-09-02;Sul;Telefone;Suporte técnico;Baixa;Concluído;91;;cliente291@example.com
+AT1388;2026-08-11;2026-08-17;Sul;Telefone;Suporte técnico;Média;Concluído;4;1;cliente008@example.com
+AT1245;2026-09-28;2026-10-01;Centro;Presencial;Financeiro;Alta;Concluído;167;5;cliente300@example.com
+AT1086;2026-10-22;2026-10-29;Sul;Presencial;Financeiro;Baixa;Concluído;6;;cliente099@example.com
+AT1247;2026-07-12;2026-07-13;Norte;E-mail;Suporte técnico;Alta;Concluído;8;4;cliente009@example.com
+AT1385;2026-11-19;;Norte;E-mail;Entrega;Média;Em andamento;91;;cliente029@example.com
+AT1068;2026-10-21;;Sul;Presencial;Acesso;Média;Em andamento;12;;cliente224@example.com
+AT1102;2026-11-14;;Norte;Presencial;Suporte técnico;Média;Cancelado;201;;cliente177@example.com
+AT1186;2026-07-16;2026-07-22;Centro;Telefone;Acesso;Baixa;Concluído;36;4;cliente260@example.com
+AT1436;2026-08-04;;Sul;Presencial;Financeiro;Média;Em andamento;172;;cliente158@example.com
+AT1147;2026-11-07;2026-11-13;Centro;Presencial;Acesso;Baixa;Concluído;235;3;cliente060@example.com
+AT1282;2026-10-02;2026-10-12;Centro;Presencial;Suporte técnico;Baixa;Concluído;143;;cliente197@example.com
+AT1189;2026-11-02;2026-11-12;Sul;Presencial;Entrega;Baixa;Concluído;41;3;cliente109@example.com
+AT1449;2026-07-09;2026-07-19;Sul;E-mail;Acesso;Média;Concluído;220;1;cliente265@example.com
+AT1264;2026-10-26;2026-11-03;Norte;Chat;Suporte técnico;Alta;Concluído;115;4;cliente100@example.com
+AT1405;2026-11-13;;Sul;Chat;Cadastro;Baixa;Em andamento;15;;cliente103@example.com
+AT1270;2026-10-23;2026-11-02;Centro;E-mail;Entrega;Baixa;Concluído;120;4;cliente047@example.com
+AT1378;2026-07-30;2026-08-03;Centro;Telefone;Cadastro;Média;Concluído;159;4;cliente125@example.com
+AT1129;2026-09-03;;Sul;E-mail;Entrega;Baixa;Em andamento;93;;cliente222@example.com
+AT1290;2026-07-30;2026-08-09;Centro;Chat;Suporte técnico;Baixa;Concluído;87;4;cliente233@example.com
+AT1418;2026-10-24;2026-10-20;Leste;Telefone;Suporte técnico;Média;Concluído;51;5;cliente242@example.com
+AT1267;2026-07-16;2026-07-24;Leste;E-mail;Suporte técnico;Média;Concluído;149;5;cliente034@example.com
+AT1118;2026-10-03;2026-10-11;Sul;Telefone;Suporte técnico;Baixa;Concluído;141;4;cliente092@example.com
+AT1453;2026-07-22;2026-07-30;Leste;E-mail;Entrega;Baixa;Concluído;120;4;cliente119@example.com
+AT1206;2026-07-10;;Sul;Chat;Cadastro;Média;Cancelado;110;;cliente277@example.com
+AT1279;2026-07-19;2026-07-30;Centro;Telefone;Suporte técnico;Média;Concluído;211;4;cliente254@example.com
+AT1352;2026-07-02;2026-07-08;Leste;E-mail;Financeiro;Média;Concluído;98;4;cliente193@example.com
+AT1183;2026-08-03;;Centro;Presencial;Cadastro;Baixa;Em andamento;29;;cliente286@example.com
+AT1246;2026-07-26;2026-07-27;Norte;E-mail;Financeiro;Média;Concluído;104;4;cliente089@example.com
+AT1303;2026-11-01;2026-11-03;Centro;Presencial;Financeiro;Baixa;Concluído;218;5;cliente050@example.com
+AT1450;2026-08-14;2026-08-20;Sul;Presencial;Entrega;Baixa;Concluído;156;4;cliente181@example.com
+AT1332;2026-08-09;;Sul;Presencial;Suporte técnico;Alta;Cancelado;205;;cliente074@example.com
+AT1254;2026-11-23;2026-11-25;Sul;Chat;Entrega;Baixa;Concluído;16;3;cliente106@example.com
+AT1429;2026-09-04;2026-09-08;Leste;E-mail;Cadastro;Baixa;Concluído;102;5;cliente118@example.com
+AT1178;2026-10-08;2026-10-11;Centro;Chat;Cadastro;Média;Concluído;164;5;cliente060@example.com
+AT1152;2026-10-16;2026-10-16;Centro;E-mail;Suporte técnico;Média;Concluído;153;2;cliente017@example.com
+AT1124;2026-10-04;;Norte;Presencial;Financeiro;Média;Cancelado;166;;cliente042@example.com
+AT1166;2026-07-28;2026-08-08;Centro;Chat;Suporte técnico;Alta;Concluído;150;4;cliente215@example.com
+AT1076;2026-10-11;2026-10-21;Leste;E-mail;financeiro;Baixa;Concluído;146;3;cliente126@example.com
+AT1100;2026-10-22;;Sul;E-mail;Financeiro;Baixa;Cancelado;15;;cliente068@example.com
+AT1451;2026-10-28;2026-11-04;Sul;E-mail;Acesso;Baixa;Concluído;103;3;cliente059@example.com
+AT1122;2026-07-25;2026-07-25;Leste;Telefone;Acesso;Alta;Concluído;28;1;cliente141@example.com
+AT1003;2026-07-13;2026-07-17;Sul;E-mail;Suporte técnico;Média;Concluído;19;5;cliente095@example.com
+AT1082;2026-07-17;2026-07-20;Sul;Presencial;Suporte técnico;Média;Concluído;119;3;cliente163@example.com
+AT1112;2026-07-31;2026-08-07;Leste;Presencial;Acesso;Média;Concluído;204;4;cliente102@example.com
+AT1120;2026-11-22;2026-11-24;Sul;Chat;Cadastro;Alta;Concluído;181;2;cliente268@example.com
+AT1058;2026-10-22;2026-10-25;Leste;Telefone;Acesso;Alta;Concluído;7;5;cliente279@example.com
+AT1350;2026-09-22;2026-09-24;Leste;Presencial;Acesso;Baixa;Concluído;205;4;cliente072@example.com
+AT1368;2026-07-11;2026-07-17;Centro;Presencial;Financeiro;Média;Concluído;30;4;cliente048@example.com
+AT1210;2026-10-08;2026-10-11;Norte;Chat;Acesso;Média;Concluído;-192;4;cliente002@example.com
+AT1338;2026-09-06;;Centro;E-mail;Suporte técnico;Alta;Em andamento;140;;cliente286@example.com
+AT1008;2026-09-05;2026-09-13;Norte;Presencial;Cadastro;Baixa;Concluído;93;5;cliente262@example.com
+AT1134;2026-08-04;2026-08-08;Norte;Chat;Acesso;Baixa;Concluído;44;;cliente258@example.com
+AT1083;2026-07-02;;Leste;Telefone;Acesso;Alta;Em andamento;118;;cliente008@example.com
+AT1185;2026-09-27;2026-09-27;Norte;Presencial;Financeiro;Média;Concluído;116;;cliente257@example.com
+AT1408;2026-10-29;2026-11-05;Leste;Telefone;Suporte técnico;Baixa;Concluído;13;1;cliente040@example.com
+AT1312;2026-11-06;2026-11-17;Sul;Chat;Suporte técnico;Baixa;Concluído;233;5;cliente023@example.com
+AT1080;2026-08-21;;Leste;Telefone;Entrega;Baixa;Em andamento;72;;cliente275@example.com
+AT1216;2026-10-28;2026-10-30;Sul;Telefone;financeiro;Baixa;Concluído;196;3;cliente169@example.com
+AT1156;2026-07-03;2026-07-09;Sul;E-mail;Acesso;Média;Concluído;67;1;cliente179@example.com
+AT1038;2026-10-27;;Norte;Telefone;Acesso;Média;Em andamento;95;;cliente290@example.com
+AT1268;2026-10-07;2026-10-15;Centro;E-mail;Acesso;Baixa;Concluído;239;1;cliente001@example.com
+AT1299;2026-10-26;2026-11-01;Centro;Telefone;Suporte técnico;Média;Concluído;112;5;cliente164@example.com
+AT1173;2026-07-06;;Norte;Presencial;Cadastro;Baixa;Em andamento;27;;cliente057@example.com
+AT1382;2026-08-22;2026-09-01;Leste;E-mail;Entrega;Média;Concluído;11;3;cliente107@example.com
+AT1084;2026-11-16;2026-11-23;Sul;Telefone;Cadastro;Baixa;Concluído;105;5;cliente137@example.com
+AT1225;2026-11-07;;Norte;E-mail;Acesso;Baixa;Cancelado;221;;cliente133@example.com
+AT1329;2026-10-06;2026-10-07;Centro;Chat;Acesso;Média;Concluído;80;;cliente221@example.com
+AT1476;2026-07-13;2026-07-19;Leste;E-mail;financeiro;Baixa;Concluído;128;4;cliente168@example.com
+AT1422;2026-09-23;2026-10-04;Norte;Chat;Suporte técnico;Média;Concluído;137;5;cliente241@example.com
+AT1121;2026-09-01;2026-09-11;Centro;Presencial;Acesso;Média;Concluído;126;0;cliente161@example.com
+AT1447;2026-10-25;2026-11-05;Sul;Telefone;Cadastro;Média;Concluído;222;3;cliente299@example.com
+AT1212;2026-07-12;2026-07-12;Leste;Telefone;Financeiro;Baixa;Concluído;192;3;cliente059@example.com
+AT1149;2026-10-29;;Norte;Presencial;Entrega;Alta;Em andamento;43;;cliente202@example.com
+AT1427;2026-10-15;2026-10-26;Leste;Presencial;Entrega;Baixa;Concluído;184;3;cliente105@example.com
+AT1333;2026-09-21;;Norte;Telefone;Entrega;Baixa;Em andamento;122;;cliente221@example.com
+AT1444;2026-10-13;;Centro;E-mail;Cadastro;Média;Cancelado;74;;cliente234@example.com
+AT1200;2026-11-02;;Leste;Telefone;Acesso;Alta;Em andamento;140;;cliente097@example.com
+AT1024;2026-07-11;2026-07-14;Norte;Presencial;Cadastro;Média;Concluído;29;3;cliente091@example.com
+AT1439;2026-11-23;2026-12-04;Norte;Presencial;Financeiro;Média;Concluído;60;5;cliente081@example.com
+AT1260;2026-07-26;2026-07-30;Leste;Chat;Finaceiro;Baixa;Concluído;33;2;cliente013@example.com
+AT1190;2026-09-13;;Norte;Presencial;Cadastro;Baixa;Em andamento;66;;cliente069@example.com
+AT1018;2026-11-26;;Sul;Presencial;Financeiro;Alta;Cancelado;140;;cliente104@example.com
+AT1242;2026-10-21;2026-10-21;Norte;Telefone;Entrega;Média;Concluído;217;4;cliente197@example.com
+AT1258;2026-11-04;2026-11-12;Sul;Presencial;Suporte técnico;Média;Concluído;113;3;cliente242@example.com
+AT1381;2026-11-01;2026-11-07;Centro;Chat;Acesso;Média;Concluído;169;5;cliente234@example.com
+AT1366;2026-09-06;2026-09-06;Sul;Presencial;Suporte técnico;Baixa;Concluído;185;4;cliente083@example.com
+AT1274;2026-07-13;2026-07-21;Sul;Chat;Cadastro;Alta;Concluído;57;3;cliente010@example.com
+AT1244;2026-08-17;2026-08-24;Sul;Chat;Cadastro;Alta;Concluído;204;1;cliente150@example.com
+AT1341;2026-09-23;;Leste;Telefone;Entrega;Baixa;Cancelado;82;;cliente248@example.com
+AT1276;2026-09-22;2026-09-29;Norte;Chat;Cadastro;Alta;Concluído;181;4;cliente296@example.com
+AT1361;2026-07-08;;Sul;Presencial;Acesso;Média;Em andamento;229;;cliente148@example.com
+AT1357;2026-07-20;2026-07-31;Leste;Chat;Financeiro;Baixa;Concluído;16;4;cliente072@example.com
+AT1229;2026-10-20;;Norte;E-mail;Cadastro;Média;Em andamento;65;;cliente204@example.com
+AT1401;2026-10-07;2026-10-08;Leste;Chat;Cadastro;Média;Concluído;216;5;cliente050@example.com
+AT1020;2026-09-26;2026-10-02;Sul;E-mail;Suporte técnico;Baixa;Concluído;220;;cliente033@example.com
+AT1416;2026-09-03;2026-09-12;Norte;E-mail;Suporte técnico;Alta;Concluído;-120;4;cliente223@example.com
+AT1159;2026-09-28;2026-10-01;Centro;E-mail;Suporte técnico;Média;Concluído;116;4;cliente118@example.com
+AT1256;2026-07-18;2026-07-23;Centro;Presencial;Acesso;Alta;Concluído;42;4;cliente053@example.com
+AT1430;2026-08-10;2026-08-11;Sul;Telefone;Cadastro;Baixa;Concluído;168;3;cliente112@example.com
+AT1222;2026-07-12;2026-07-16;Norte;Presencial;Entrega;Média;Concluído;111;1;cliente097@example.com
+AT1047;2026-11-14;2026-11-19;Norte;Chat;Acesso;Alta;Concluído;142;4;cliente183@example.com
+AT1374;2026-10-15;2026-10-17;Sul;E-mail;Entrega;Alta;Concluído;118;5;cliente111@example.com
+AT1060;2026-09-22;2026-09-25;Leste;E-mail;Entrega;Alta;Concluído;19;5;cliente199@example.com
+AT1052;2026-10-14;2026-10-21;Sul;Telefone;Entrega;Média;Concluído;135;3;cliente010@example.com
+AT1344;2026-11-11;2026-11-13;Sul;Telefone;Financeiro;Baixa;Concluído;209;4;cliente286@example.com
+AT1033;2026-08-07;2026-08-11;Leste;E-mail;Entrega;Média;Concluído;198;5;cliente149@example.com
+AT1277;2026-08-20;2026-08-29;Centro;Chat;Acesso;Média;Concluído;31;5;cliente024@example.com
+AT1092;2026-08-05;;Norte;Chat;Entrega;Baixa;Cancelado;37;;cliente169@example.com
+AT1455;2026-10-01;;Centro;E-mail;Cadastro;Média;Em andamento;230;;cliente251@example.com
+AT1266;2026-11-14;2026-11-16;Norte;Telefone;Financeiro;Alta;Concluído;85;4;cliente006@example.com
+AT1011;2026-09-07;;Sul;Chat;Acesso;Baixa;Em andamento;210;;cliente140@example.com
+AT1067;2026-10-13;2026-10-21;Centro;Presencial;Cadastro;Baixa;Concluído;33;5;cliente196@example.com
+AT1473;2026-10-31;;Norte;Presencial;Suporte técnico;Alta;Cancelado;73;;cliente281@example.com
+AT1001;2026-10-26;2026-11-06;Leste;E-mail;Acesso;Alta;Concluído;195;3;cliente253@example.com
+AT1223;2026-10-03;2026-10-04;Sul;Telefone;Acesso;Baixa;Concluído;106;5;cliente105@example.com
+AT1030;2026-07-17;2026-07-24;Norte;E-mail;Financeiro;Média;Concluído;20;2;cliente300@example.com
+AT1391;2026-10-06;2026-10-09;Sul;Presencial;Suporte técnico;Média;Concluído;236;5;cliente108@example.com
+AT1460;2026-10-23;;Leste;Telefone;Acesso;Alta;Em andamento;44;;cliente253@example.com
+AT1054;2026-11-09;;Centro;Presencial;Cadastro;Baixa;Em andamento;101;;cliente029@example.com
+AT1297;2026-08-08;2026-08-13;Norte;E-mail;Acesso;Baixa;Concluído;57;5;cliente112@example.com
+AT1311;2026-07-31;;Leste;Telefone;Suporte técnico;Baixa;Em andamento;149;;cliente090@example.com
+AT1089;2026-10-15;2026-10-21;Leste;Presencial;Acesso;Baixa;Concluído;234;3;cliente176@example.com
+AT1285;2026-09-29;2026-10-07;Sul;Chat;Acesso;Baixa;Concluído;225;;cliente149@example.com
+AT1421;2026-10-11;;Sul;Telefone;Entrega;Média;Em andamento;177;;cliente154@example.com
+AT1070;2026-10-29;2026-11-04;Sul;Chat;Entrega;Baixa;Concluído;80;5;cliente196@example.com
+AT1359;2026-07-02;2026-07-03;Centro;E-mail;Cadastro;Média;Concluído;49;;cliente056@example.com
+AT1377;2026-11-26;2026-12-06;Leste;Telefone;Cadastro;Alta;Concluído;9;4;cliente173@example.com
+AT1105;2026-08-10;2026-08-18;Centro;Telefone;Cadastro;Baixa;Concluído;229;5;cliente220@example.com
+AT1316;2026-11-27;2026-12-08;Norte;Telefone;Acesso;Baixa;Concluído;18;2;cliente136@example.com
+AT1452;2026-09-12;2026-09-23;Leste;E-mail;Suporte técnico;Média;Concluído;60;3;cliente070@example.com
+AT1027;2026-07-16;2026-07-23;Leste;Telefone;Acesso;Alta;Concluído;107;4;cliente056@example.com
+AT1165;2026-10-10;2026-10-12;Centro;Telefone;Financeiro;Baixa;Concluído;197;2;cliente041@example.com
+AT1257;2026-07-28;2026-08-02;Norte;Presencial;Cadastro;Média;Concluído;175;;cliente189@example.com
+AT1145;2026-10-18;;Norte;Chat;Cadastro;Alta;Em andamento;87;;cliente015@example.com
+AT1037;2026-07-01;2026-07-03;Centro;Telefone;Cadastro;Baixa;Concluído;239;3;cliente129@example.com
+AT1098;2026-08-14;2026-08-20;Leste;Presencial;Suporte técnico;Baixa;Concluído;140;4;cliente053@example.com
+AT1006;2026-11-13;2026-11-22;Sul;E-mail;Cadastro;Baixa;Concluído;106;5;cliente166@example.com
+AT1389;2026-08-24;2026-08-29;Norte;E-mail;Cadastro;Média;Concluído;133;5;cliente109@example.com
+AT1233;2026-11-05;;Norte;Telefone;Suporte técnico;Alta;Em andamento;199;;cliente285@example.com
+AT1048;2026-11-24;2026-11-24;Sul;Telefone;Financeiro;Alta;Concluído;204;1;cliente211@example.com
+AT1310;2026-07-01;2026-07-04;Centro;Chat;Suporte técnico;Média;Concluído;-165;3;cliente210@example.com
+AT1321;2026-10-23;2026-10-31;Norte;E-mail;Finaceiro;Baixa;Concluído;91;3;cliente025@example.com
+AT1424;2026-08-25;2026-08-27;Sul;Presencial;Suporte técnico;Baixa;Concluído;32;;cliente072@example.com
+AT1204;2026-08-12;2026-08-15;Leste;Presencial;Financeiro;Baixa;Concluído;215;4;cliente107@example.com
+AT1050;2026-07-05;2026-07-15;Centro;Presencial;Financeiro;Alta;Concluído;46;3;cliente013@example.com
+AT1263;2026-09-20;;Centro;Presencial;Financeiro;Média;Em andamento;127;;cliente199@example.com
+AT1445;2026-10-06;;Leste;Chat;Entrega;Média;Em andamento;225;;cliente108@example.com
+AT1198;2026-07-03;2026-07-11;Norte;Telefone;Financeiro;Média;Concluído;134;3;cliente091@example.com
+AT1180;2026-08-24;2026-09-03;Leste;Chat;financeiro;Baixa;Concluído;6;3;cliente287@example.com
+AT1291;2026-11-05;2026-11-06;Centro;E-mail;Cadastro;Baixa;Concluído;166;2;cliente230@example.com
+AT1091;2026-09-13;;Leste;Presencial;Suporte técnico;Baixa;Em andamento;85;;cliente040@example.com
+AT1353;2026-09-01;2026-09-03;Norte;E-mail;Financeiro;Baixa;Concluído;96;5;cliente274@example.com
+AT1400;2026-07-16;2026-07-18;Leste;Chat;Cadastro;Média;Concluído;230;2;cliente137@example.com
+AT1345;2026-08-21;2026-08-28;Leste;E-mail;Suporte técnico;Média;Concluído;208;4;cliente088@example.com
+AT1380;2026-10-19;2026-10-21;Norte;Telefone;Entrega;Baixa;Concluído;31;;cliente254@example.com
+AT1071;2026-10-06;2026-10-16;Leste;Chat;Acesso;Média;Concluído;107;4;cliente073@example.com
+AT1399;2026-10-21;;Sul;Telefone;Entrega;Baixa;Em andamento;143;;cliente042@example.com
+AT1354;2026-09-31;2026-09-08;Leste;Chat;Entrega;Alta;Concluído;83;4;cliente235@example.com
+AT1362;2026-10-02;2026-10-02;Norte;Chat;Entrega;Média;Concluído;120;3;cliente217@example.com
+AT1443;2026-08-04;2026-08-14;Sul;Presencial;Suporte técnico;Baixa;Concluído;81;;cliente015@example.com
+AT1019;2026-08-01;;Norte;Chat;Entrega;Baixa;Em andamento;222;;cliente251@example.com
+AT1072;2026-07-27;;Centro;Chat;Financeiro;Média;Cancelado;225;;cliente002@example.com
+AT1469;2026-08-27;;Norte;Chat;Suporte técnico;Baixa;Em andamento;55;;cliente212@example.com
+AT1419;2026-07-09;;Norte;Chat;Entrega;Baixa;Em andamento;51;;cliente008@example.com
+AT1313;2026-08-25;2026-09-05;Leste;E-mail;financeiro;Alta;Concluído;164;2;cliente059@example.com
+AT1063;2026-11-31;2026-10-10;Centro;Chat;Cadastro;Baixa;Concluído;47;5;cliente127@example.com
+AT1181;2026-08-09;;Sul;E-mail;Financeiro;Baixa;Em andamento;57;;cliente218@example.com
+AT1188;2026-08-29;;Centro;Telefone;Cadastro;Alta;Em andamento;120;;cliente134@example.com
+AT1004;2026-10-21;2026-10-27;Sul;Presencial;Cadastro;Alta;Concluído;210;5;cliente247@example.com
+AT1404;2026-09-24;;Centro;Presencial;Suporte técnico;Alta;Cancelado;78;;cliente277@example.com
+AT1306;2026-08-23;;Norte;E-mail;Suporte técnico;Baixa;Cancelado;109;;cliente080@example.com
+AT1365;2026-09-25;2026-09-28;Norte;Presencial;Suporte técnico;Média;Concluído;143;3;cliente172@example.com
+AT1393;2026-08-01;2026-08-08;Sul;E-mail;Suporte técnico;Baixa;Concluído;93;4;cliente243@example.com
+AT1197;2026-10-06;2026-10-06;Centro;Telefone;Cadastro;Baixa;Concluído;76;4;cliente188@example.com
+AT1335;2026-09-01;2026-09-07;Leste;Telefone;Acesso;Média;Concluído;131;4;cliente078@example.com
+AT1075;2026-10-04;2026-10-05;Sul;Telefone;Suporte técnico;Baixa;Concluído;92;3;cliente031@example.com
+AT1115;2026-07-15;2026-07-22;Norte;E-mail;Suporte técnico;Baixa;Concluído;81;;cliente041@example.com
+AT1301;2026-11-31;2026-11-12;Centro;Presencial;Entrega;Baixa;Concluído;106;4;cliente127@example.com
+AT1195;2026-09-22;;Sul;E-mail;Suporte técnico;Baixa;Em andamento;65;;cliente115@example.com
+AT1184;2026-11-03;;Leste;Telefone;Entrega;Baixa;Em andamento;53;;cliente074@example.com
+AT1349;2026-08-08;2026-08-12;Sul;E-mail;Acesso;Média;Concluído;83;3;cliente266@example.com
+AT1468;2026-08-14;2026-08-14;Sul;Chat;Financeiro;Média;Concluído;134;3;cliente193@example.com
+AT1220;2026-08-05;2026-08-06;Leste;Chat;financeiro;Baixa;Concluído;79;4;cliente239@example.com
+AT1440;2026-11-17;;Norte;E-mail;Financeiro;Média;Em andamento;174;;cliente224@example.com
+AT1243;2026-09-13;;Norte;E-mail;Entrega;Média;Em andamento;189;;cliente038@example.com
+AT1293;2026-09-07;2026-09-17;Sul;E-mail;Financeiro;Baixa;Concluído;162;3;cliente116@example.com
+AT1309;2026-09-30;2026-09-30;Leste;E-mail;Suporte técnico;Média;Concluído;51;2;cliente137@example.com
+AT1196;2026-09-26;;Norte;Chat;Cadastro;Baixa;Cancelado;115;;cliente170@example.com
+AT1099;2026-11-08;2026-11-14;Sul;Telefone;Acesso;Alta;Concluído;28;4;cliente079@example.com
+AT1342;2026-10-31;2026-11-03;Sul;Chat;Cadastro;Baixa;Concluído;163;4;cliente260@example.com
+AT1403;2026-10-23;2026-10-25;Centro;Chat;Cadastro;Baixa;Concluído;157;4;cliente031@example.com
+AT1174;2026-09-15;2026-09-15;Centro;Telefone;Suporte técnico;Baixa;Concluído;119;3;cliente075@example.com
+AT1049;2026-09-17;2026-09-24;Norte;E-mail;Financeiro;Baixa;Concluído;171;4;cliente022@example.com
+AT1154;2026-11-23;2026-11-30;Leste;E-mail;Acesso;Baixa;Concluído;139;3;cliente063@example.com
+AT1250;2026-07-02;2026-07-13;Leste;Presencial;Cadastro;Baixa;Concluído;238;5;cliente135@example.com
+AT1209;2026-07-29;2026-07-31;Sul;Chat;Financeiro;Baixa;Concluído;91;3;cliente121@example.com
+AT1461;2026-08-23;;Leste;Presencial;Suporte técnico;Média;Cancelado;15;;cliente215@example.com
+AT1423;2026-07-22;2026-07-29;Leste;Presencial;Acesso;Média;Concluído;224;5;cliente300@example.com
+AT1323;2026-10-18;2026-10-24;Sul;Presencial;Financeiro;Baixa;Concluído;118;4;cliente188@example.com
+AT1002;2026-08-03;;Leste;E-mail;Acesso;Média;Em andamento;16;;cliente153@example.com
+AT1336;2026-08-19;2026-08-21;Sul;E-mail;Acesso;Média;Concluído;195;;cliente174@example.com
+AT1005;2026-10-12;2026-10-16;Norte;E-mail;Cadastro;Baixa;Concluído;56;4;cliente118@example.com
+AT1414;2026-11-13;2026-11-22;Sul;E-mail;Entrega;Baixa;Concluído;63;5;cliente056@example.com
+AT1101;2026-08-22;2026-08-27;Norte;Telefone;Cadastro;Baixa;Concluído;201;;cliente275@example.com
+AT1248;2026-07-08;2026-07-09;Centro;Chat;Acesso;Baixa;Concluído;32;3;cliente263@example.com
+AT1379;2026-07-04;;Leste;E-mail;Suporte técnico;Alta;Cancelado;227;;cliente082@example.com
+AT1402;2026-08-04;2026-08-13;Leste;Telefone;Entrega;Baixa;Concluído;-202;4;cliente097@example.com
+AT1219;2026-07-15;2026-07-16;Norte;Telefone;Acesso;Média;Concluído;51;4;cliente118@example.com
+AT1410;2026-11-01;2026-10-24;Sul;Telefone;Cadastro;Baixa;Concluído;10;5;cliente199@example.com
+AT1479;2026-11-11;2026-11-19;Leste;Chat;Acesso;Baixa;Concluído;167;;cliente065@example.com
+AT1307;2026-08-14;2026-08-24;Norte;Chat;Cadastro;Baixa;Concluído;210;4;cliente056@example.com
+AT1283;2026-08-04;2026-08-06;Norte;Telefone;Entrega;Média;Concluído;86;5;cliente104@example.com
+AT1228;2026-11-24;2026-11-30;Norte;Presencial;Suporte técnico;Média;Concluído;116;2;cliente112@example.com
+AT1240;2026-10-20;2026-10-24;Sul;Chat;Cadastro;Média;Concluído;37;1;cliente075@example.com
+AT1238;2026-09-31;2026-07-25;Leste;Telefone;Suporte técnico;Média;Concluído;195;4;cliente271@example.com
+AT1371;2026-10-31;2026-11-03;Leste;Telefone;Acesso;Baixa;Concluído;232;3;cliente175@example.com
+AT1203;2026-08-31;2026-08-31;Norte;Chat;Suporte técnico;Baixa;Concluído;201;3;cliente284@example.com
+AT1042;2026-10-17;;Norte;Telefone;Financeiro;Baixa;Cancelado;15;;cliente219@example.com
+AT1348;2026-13-05;2026-11-30;Leste;Telefone;Cadastro;Baixa;Concluído;95;4;cliente027@example.com
+AT1207;2026-08-22;2026-08-31;Centro;E-mail;Cadastro;Alta;Concluído;115;4;cliente145@example.com
+AT1241;2026-10-10;;Norte;Chat;Financeiro;Média;Cancelado;154;;cliente004@example.com
+AT1135;2026-09-26;;Centro;Chat;Suporte técnico;Média;Em andamento;221;;cliente181@example.com
+AT1085;2026-08-16;2026-08-20;Centro;Telefone;Financeiro;Média;Concluído;43;5;cliente263@example.com
+AT1431;2026-07-05;2026-07-05;Sul;Telefone;Acesso;Alta;Concluído;185;2;cliente166@example.com
+AT1304;2026-07-21;2026-07-29;Norte;Chat;Acesso;Baixa;Concluído;230;4;cliente126@example.com
+AT1170;2026-09-08;2026-09-14;Centro;E-mail;Cadastro;Baixa;Concluído;210;4;cliente276@example.com
+AT1117;2026-10-20;;Norte;Telefone;Acesso;Baixa;Em andamento;130;;cliente282@example.com
+AT1435;2026-07-25;2026-08-02;Leste;E-mail;Cadastro;Média;Concluído;207;3;cliente280@example.com
+AT1343;2026-10-14;2026-10-25;Norte;E-mail;financeiro;Alta;Concluído;214;4;cliente180@example.com
+AT1425;2026-08-07;2026-08-15;Centro;Chat;Acesso;Alta;Concluído;78;1;cliente233@example.com
+AT1434;2026-11-05;2026-11-05;Centro;Telefone;Suporte técnico;Média;Concluído;230;4;cliente079@example.com
+AT1360;2026-11-16;;Norte;Chat;Cadastro;Baixa;Em andamento;57;;cliente299@example.com
+AT1009;2026-07-28;2026-07-28;Centro;Chat;Entrega;Baixa;Concluído;142;5;cliente273@example.com
+AT1466;2026-10-09;2026-10-19;Norte;Presencial;Cadastro;Baixa;Concluído;167;4;cliente117@example.com
+AT1456;2026-11-09;;Norte;Telefone;Entrega;Baixa;Cancelado;209;;cliente222@example.com
+AT1016;2026-09-01;;Sul;Telefone;Acesso;Alta;Em andamento;160;;cliente050@example.com
+AT1221;2026-11-15;2026-11-19;Leste;E-mail;financeiro;Média;Concluído;60;4;cliente268@example.com
+AT1318;2026-09-08;2026-09-15;Leste;E-mail;Suporte técnico;Baixa;Concluído;5;3;cliente260@example.com
+AT1110;2026-08-02;2026-08-08;Norte;Chat;Financeiro;Baixa;Concluído;206;4;cliente147@example.com
+AT1237;2026-10-03;2026-10-12;Centro;E-mail;Financeiro;Baixa;Concluído;68;3;cliente296@example.com
+AT1136;2026-09-24;2026-09-24;Centro;Chat;Financeiro;Baixa;Concluído;100;4;cliente162@example.com
+AT1386;2026-10-18;2026-10-22;Sul;Presencial;Financeiro;Alta;Concluído;118;3;cliente026@example.com
+AT1284;2026-10-28;2026-11-07;Norte;Presencial;Acesso;Baixa;Concluído;181;5;cliente048@example.com
+AT1021;2026-09-11;;Centro;Telefone;Acesso;Média;Em andamento;128;;cliente220@example.com
+AT1077;2026-07-18;;Leste;E-mail;Suporte técnico;Alta;Em andamento;61;;cliente251@example.com
+AT1201;2026-08-04;2026-08-05;Centro;E-mail;Entrega;Média;Concluído;218;4;cliente171@example.com
+AT1231;2026-10-24;2026-11-01;Leste;E-mail;Acesso;Média;Concluído;6;3;cliente146@example.com
+AT1319;2026-07-29;2026-07-31;Sul;E-mail;Acesso;Baixa;Concluído;107;3;cliente151@example.com
+AT1096;2026-08-13;2026-08-17;Sul;Telefone;Cadastro;Baixa;Concluído;143;2;cliente210@example.com
+AT1179;2026-09-10;2026-09-17;Norte;Presencial;Suporte técnico;Média;Concluído;126;4;cliente044@example.com
+AT1064;2026-08-30;2026-08-31;Sul;Presencial;Entrega;Baixa;Concluído;153;2;cliente277@example.com
+AT1288;2026-07-21;2026-07-27;Sul;Chat;Cadastro;Média;Concluído;62;4;cliente245@example.com
+AT1289;2026-11-16;2026-11-18;Leste;Chat;Cadastro;Baixa;Concluído;30;4;cliente056@example.com
+AT1127;2026-09-25;2026-09-30;Leste;E-mail;Cadastro;Baixa;Concluído;198;5;cliente036@example.com
+AT1334;2026-07-15;2026-07-16;Norte;Chat;Acesso;Alta;Concluído;115;4;cliente283@example.com
+AT1446;2026-09-05;;Centro;Chat;Cadastro;Baixa;Em andamento;147;;cliente249@example.com
+AT1043;2026-07-27;2026-07-19;Centro;Telefone;Entrega;Baixa;Concluído;41;5;cliente281@example.com
+AT1441;2026-07-07;2026-07-15;Sul;E-mail;Acesso;Baixa;Concluído;235;4;cliente048@example.com
+AT1462;2026-11-14;;Leste;Chat;Financeiro;Baixa;Em andamento;88;;cliente246@example.com
+AT1108;2026-11-01;2026-11-07;Leste;Presencial;Suporte técnico;Baixa;Concluído;53;4;cliente097@example.com
+AT1252;2026-11-12;2026-11-18;Sul;Telefone;Acesso;Média;Concluído;238;4;cliente164@example.com
+AT1420;2026-08-16;2026-08-23;Centro;Presencial;Suporte técnico;Baixa;Concluído;106;;cliente181@example.com
+AT1012;2026-10-03;2026-10-09;Centro;Chat;Financeiro;Média;Concluído;74;5;cliente216@example.com
+AT1478;2026-07-22;2026-07-27;Leste;E-mail;Cadastro;Baixa;Concluído;34;;cliente233@example.com
+AT1162;2026-09-17;2026-09-20;Leste;Presencial;Cadastro;Alta;Concluído;143;5;cliente208@example.com
+AT1161;2026-07-24;2026-08-02;Centro;Chat;Acesso;Baixa;Concluído;75;3;cliente143@example.com
+AT1023;2026-10-05;2026-10-13;Leste;Telefone;Acesso;Baixa;Concluído;22;5;cliente205@example.com
+AT1357;2026-07-20;2026-07-31;Leste;Chat;Financeiro;Baixa;Concluído;16;4;cliente072@example.com
+AT1161;2026-07-24;2026-08-02;Centro;Chat;Acesso;Baixa;Concluído;75;3;cliente143@example.com
+AT1467;2026-09-13;2026-09-18;Norte;Chat;Acesso;Baixa;Concluído;23;4;cliente254@example.com
+AT1202;2026-09-11;2026-09-18;Leste;Presencial;Financeiro;Baixa;Concluído;179;7;cliente228@example.com
+AT1146;2026-10-18;2026-10-25;Norte;Presencial;Entrega;Baixa;Concluído;110;4;cliente150@example.com
+AT1355;2026-10-05;;Leste;Chat;Financeiro;Média;Em andamento;142;;cliente191@example.com
+AT1475;2026-07-18;2026-07-23;Sul;Chat;Cadastro;Média;Concluído;185;;cliente053@example.com
+AT1070;2026-10-29;2026-11-04;Sul;Chat;Entrega;Baixa;Concluído;80;5;cliente196@example.com
+AT1396;2026-07-28;;Leste;Presencial;Cadastro;Média;Em andamento;30;;cliente215@example.com
+AT1236;2026-08-16;2026-08-21;Norte;Chat;Entrega;Alta;Concluído;96;4;cliente251@example.com
+AT1472;2026-09-18;2026-09-25;Sul;Telefone;Financeiro;Média;Concluído;60;;cliente167@example.com
+AT1155;2026-11-03;2026-11-03;Norte;Chat;Acesso;Alta;Concluído;148;3;cliente246@example.com
+AT1337;2026-09-30;2026-10-10;Centro;Chat;Acesso;Média;Concluído;161;;cliente206@example.com
+AT1287;2026-08-04;2026-08-11;Centro;Chat;Entrega;Média;Concluído;170;2;cliente192@example.com
+AT1213;2026-10-20;2026-10-26;Leste;E-mail;Acesso;Baixa;Concluído;223;4;cliente177@example.com

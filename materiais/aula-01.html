@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 01 | Material | Repositório do Projeto e Contexto do Agente</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 10%22><rect width=%2210%22 height=%2210%22 fill=%22%232e2640%22/><rect x=%223%22 y=%223%22 width=%224%22 height=%224%22 fill=%22%2389cea5%22/></svg>">
+<link rel="stylesheet" href="../css/aulas.css">
+</head>
+<body>
+<header class="topo"><div class="larg"><a class="marca" href="../index.html">Inteli</a><a href="../slides/aula-01.html">Slides</a><a href="../planos/aula-01.html">Plano de ensino</a><a href="../index.html">Módulo</a></div></header>
+<main>
+<div class="cab"><div class="larg"><span class="rotulo">Aula 01 · Material · Sprint 1 · Data a definir · 120 minutos</span><h1>Repositório do Projeto e Contexto do Agente</h1><p>Neste encontro, o grupo monta o ambiente de trabalho do projeto, escreve o primeiro arquivo de contexto do repositório e faz, com a ajuda do agente, o primeiro reconhecimento dos dados do parceiro.</p><div class="acoes"><button class="bt p" type="button" data-pdf>Exportar PDF</button></div></div></div>
+<div class="larg doc"><aside class="indice"><nav aria-label="Sumário"><a href="#s0">Sobre este encontro</a><a href="#s1">1. O que muda quando o agente escreve o código</a><a href="#s2">2. Do pedido vago à especificação</a><a href="#s3">3. O ambiente do projeto</a><a href="#s4">4. Preparação antes da aula</a><a href="#s5">5. Criar o projeto</a><a href="#s6">6. Publicar o repositório</a><a href="#s7">7. O arquivo de contexto</a><a href="#s8">8. Explorar os dados com o agente</a><a href="#s9">9. Conferir antes de aceitar</a><a href="#s10">10. Erros recorrentes</a><a href="#s11">11. Entregável e checklist</a><a href="#s12">12. Referências</a></nav></aside><article>
+<h2 id="s0">Sobre este encontro</h2>
+<h3>Objetivo de aprendizagem</h3>
+<p>Configurar o repositório do projeto com o agente de código disponível ao grupo, escrever o arquivo de contexto inicial do repositório e usar o agente para explorar e documentar os dados do parceiro, conferindo cada saída antes de aceitá-la.</p>
+<h3>Estratégia</h3>
+<p>Conversa curta sobre como especificar um pedido, prática guiada no repositório do grupo e exploração de uma base de dados com o agente, seguida de conferência entre grupos.</p>
+<h3>Estrutura do encontro</h3>
+<div class="tab"><table><thead><tr><th scope="col">Minutos</th><th scope="col">Bloco</th></tr></thead><tbody><tr><td>0 a 5</td><td>Abertura e objetivo</td></tr><tr><td>5 a 20</td><td>Do pedido vago à especificação</td></tr><tr><td>20 a 55</td><td>Ambiente e repositório</td></tr><tr><td>55 a 75</td><td>Arquivo de contexto</td></tr><tr><td>75 a 105</td><td>Exploração dos dados com o agente</td></tr><tr><td>105 a 115</td><td>Conferência entre grupos</td></tr><tr><td>115 a 120</td><td>Fechamento e entregável</td></tr></tbody></table></div>
+<div class="nota"><b>Onde isso é cobrado</b>Repositório do Projeto e Contexto do Agente (sprint 1).</div>
+<h2 id="s1">1. O que muda quando o agente escreve o código</h2>
+<p>Hoje o código de um dashboard pode ser escrito por um agente de IA em poucas horas. A dificuldade, porém, não desapareceu: mudou de lugar. O que separa um bom engenheiro de software de quem só pede telas é saber dizer ao agente o que construir, em que limites e como verificar o resultado.</p>
+<p>A razão é simples. O agente trabalha com aquilo que lhe foi informado e completa o restante com o que é mais provável. Uma lacuna no pedido vira uma decisão tomada sem o grupo, e um resultado que parece pronto pode repousar sobre uma suposição errada. Quanto mais rápido o código aparece, mais cedo esse tipo de erro entra no projeto.</p>
+<p>Este encontro trabalha as duas defesas disponíveis: um arquivo de contexto, que reduz as lacunas, e a conferência, que revela as que sobraram.</p>
+<h2 id="s2">2. Do pedido vago à especificação</h2>
+<p>Um pedido verificável responde a três perguntas: <b>o que construir</b>, <b>em que limites</b> e <b>como verificar</b>. A comparação abaixo usa a mesma necessidade.</p>
+<div class="tab"><table><thead><tr><th scope="col"></th><th scope="col">Pedido vago</th><th scope="col">Pedido especificado</th></tr></thead><tbody><tr><td>O que construir</td><td>Faça um dashboard de atendimentos</td><td>Mostre o número de atendimentos concluídos por unidade e por mês</td></tr><tr><td>Limites</td><td>Não informa</td><td>Use apenas <code>dados/atendimentos.csv</code>, sem alterar o arquivo e sem novos pacotes</td></tr><tr><td>Verificação</td><td>Não informa</td><td>O total exibido deve coincidir com a contagem direta no arquivo, e registros descartados devem ser listados</td></tr></tbody></table></div>
+<p>O segundo pedido ainda deixa uma questão em aberto: um atendimento concluído pertence ao mês de abertura ou ao de fechamento? A especificação não elimina as dúvidas, mas as torna visíveis antes do código.</p>
+<div class="nota"><b>Exercício</b>Reescreva o pedido “crie uma tela com os indicadores principais” respondendo às três perguntas. Troque com outro grupo e marque o que ainda permite mais de uma interpretação.</div>
+<h2 id="s3">3. O ambiente do projeto</h2>
+<p>O ambiente reúne um repositório no GitHub, uma aplicação Blazor em .NET <span data-net>11</span> e o agente de código disponível ao grupo. Os exemplos usam o Claude Code. Com outro agente mudam os comandos, mas não o método.</p>
+<p>Esse ambiente local é a primeira metade do preparo. Na semana 3, o grupo recebe a conta de nuvem do projeto, onde a solução vai rodar até a entrega. Por isso, o repositório deve estar organizado desde já: é a partir dele que a aplicação chegará à nuvem.</p>
+<h2 id="s4">4. Preparação antes da aula</h2>
+<p>As instalações devem ser feitas antes do encontro. No Windows, o nível de permissão muda conforme a ferramenta.</p>
+<div class="cod"><div><span>PowerShell como administrador</span><button type="button">Copiar</button></div><pre><code>winget install --id Git.Git -e
+winget install --id Microsoft.DotNet.SDK.<span data-net>11</span> -e
+winget install --id GitHub.cli -e</code></pre></div>
+<div class="cod"><div><span>PowerShell comum, sem administrador</span><button type="button">Copiar</button></div><pre><code>winget install --id Microsoft.VisualStudioCode -e
+winget install --id Anthropic.ClaudeCode -e</code></pre></div>
+<div class="nota al"><b>Atenção às permissões</b>O Git deve ser instalado como administrador. O Claude Code <b>não</b> pode ser instalado em um terminal de administrador.</div>
+<p>Feche todos os terminais, abra um novo PowerShell comum e confira. Cada comando deve exibir um número de versão.</p>
+<div class="cod"><div><span>Conferência</span><button type="button">Copiar</button></div><pre><code>git --version
+dotnet --version
+gh --version
+claude --version</code></pre></div>
+<h3>macOS</h3>
+<p>Com o Homebrew instalado:</p>
+<div class="cod"><div><span>Terminal</span><button type="button">Copiar</button></div><pre><code>brew install git gh
+brew install --cask dotnet-sdk visual-studio-code claude-code</code></pre></div>
+<p>Confira se <code>dotnet --version</code> mostra a versão <span data-net>11</span>. Se não mostrar, use o instalador da página oficial de downloads do .NET. No Linux, siga as páginas indicadas nas referências.</p>
+<h3>Contas</h3>
+<ul><li><b>GitHub:</b> cada integrante precisa de uma conta.</li><li><b>Agente de código:</b> confirme qual acesso o grupo usará. O plano gratuito do Claude não inclui o Claude Code.</li></ul>
+<div class="cod"><div><span>Identificação e autenticação</span><button type="button">Copiar</button></div><pre><code>git config --global user.name "Seu Nome"
+git config --global user.email "seu@email"
+gh auth login</code></pre></div>
+<p>Em <code>gh auth login</code>, escolha GitHub.com, HTTPS e autenticação pelo navegador. O código exibido no terminal é pessoal e não deve ser compartilhado.</p>
+<h2 id="s5">5. Criar o projeto</h2>
+<p>Uma pessoa do grupo cria o projeto. As demais acompanham e, depois da publicação, clonam o repositório. Use uma pasta local, fora do Google Drive ou do OneDrive, porque a sincronização pode interferir no Git e na compilação.</p>
+<div class="cod"><div><span>PowerShell</span><button type="button">Copiar</button></div><pre><code>mkdir C:\projetos\dashboard-parceiro
+cd C:\projetos\dashboard-parceiro
+git init -b main
+dotnet new gitignore
+Add-Content .gitignore "`ndados/"
+mkdir dados, docs
+dotnet new sln
+dotnet new blazor -n Dashboard -o src/Dashboard --interactivity Server
+dotnet sln add src/Dashboard</code></pre></div>
+<p>No macOS, use uma pasta como <code>~/projetos/dashboard-parceiro</code> e troque a linha do <code>Add-Content</code> por <code>echo "dados/" &gt;&gt; .gitignore</code>. A linha seguinte passa a ser <code>mkdir dados docs</code>, sem a vírgula.</p>
+<p>Antes de colocar qualquer arquivo em <code>dados/</code>, confirme que a pasta está fora do controle de versão:</p>
+<div class="cod"><div><span>Verificação</span><button type="button">Copiar</button></div><pre><code>git check-ignore dados/teste.csv</code></pre></div>
+<p>A resposta deve ser <code>dados/teste.csv</code>. Se nada aparecer, a regra não está no <code>.gitignore</code>.</p>
+<h3>Executar a aplicação</h3>
+<div class="cod"><div><span>Terminal</span><button type="button">Copiar</button></div><pre><code>dotnet run --project src/Dashboard</code></pre></div>
+<p>Abra no navegador o endereço exibido em <code>Now listening on</code>. Entre em <b>Counter</b> e clique no botão: se o número aumentar, a interatividade funciona. Encerre com <code>Ctrl+C</code> antes de compilar novamente ou de pedir ao agente que compile.</p>
+<h2 id="s6">6. Publicar o repositório</h2>
+<div class="cod"><div><span>PowerShell</span><button type="button">Copiar</button></div><pre><code>git add .
+git status
+git commit -m "Estrutura inicial do projeto"
+gh repo create dashboard-parceiro --private --source=. --push</code></pre></div>
+<p>Leia a saída de <code>git status</code> antes do commit. A lista não pode conter <code>dados/</code>, <code>bin/</code> nem <code>obj/</code>. Depois da publicação, adicione os integrantes e o professor em <b>Settings > Collaborators</b>. Sem esse acesso, um repositório privado responde com erro 404.</p>
+<div class="cod"><div><span>Demais integrantes</span><button type="button">Copiar</button></div><pre><code>gh repo clone USUARIO/dashboard-parceiro
+cd dashboard-parceiro
+mkdir dados</code></pre></div>
+<p>A pasta <code>dados/</code> não vem no clone, justamente porque não é versionada. Cada integrante copia os arquivos para a própria máquina.</p>
+<h2 id="s7">7. O arquivo de contexto</h2>
+<p>O agente começa cada sessão sem conhecer o projeto. O arquivo de contexto, mantido na raiz do repositório, informa o que ele precisa saber. No Claude Code, o arquivo é o <code>CLAUDE.md</code>. Outros agentes usam o <code>AGENTS.md</code>.</p>
+<div class="cod"><div><span>Gerar a primeira versão</span><button type="button">Copiar</button></div><pre><code>claude
+/init</code></pre></div>
+<p>Abra o agente na pasta do projeto e desative o modo automático com <code>Shift+Tab</code>, para que ele peça autorização antes de gravar. O <code>/init</code> analisa o repositório e propõe um texto inicial. O resultado é útil, mas parcial:</p>
+<div class="tab"><table><thead><tr><th scope="col">O agente consegue deduzir</th><th scope="col">Só o grupo pode informar</th></tr></thead><tbody><tr><td>Tecnologias e versões</td><td>Objetivo do dashboard e quem o usará</td></tr><tr><td>Comandos de compilação e execução</td><td>Significado dos dados do parceiro</td></tr><tr><td>Organização das pastas</td><td>O que o agente não pode fazer</td></tr><tr><td>Ausência de testes</td><td>Como o resultado será aceito</td></tr></tbody></table></div>
+<p>Revise o texto gerado, corrija o que estiver errado e acrescente o bloco abaixo:</p>
+<div class="cod"><div><span>Acrescentar ao CLAUDE.md</span><button type="button">Copiar</button></div><pre><code>## Contexto do projeto
+- Objetivo do dashboard: A DEFINIR
+- Parceiro e usuários: A DEFINIR
+- Fontes e formato dos dados: A DEFINIR
+- Não presuma itens marcados como A DEFINIR. Pergunte antes.
+
+## Regras sobre os dados
+- Os dados ficam em `dados/` e nunca devem ser incluídos em commits.
+- Não altere os arquivos originais.
+- Não copie dados pessoais ou credenciais para código, documentação ou logs.
+
+## Limites do agente
+- Apresente um plano antes de alterar mais de um arquivo.
+- Não adicione pacotes nem faça commit ou push sem autorização.
+
+## Verificação
+- Execute `dotnet build` ao concluir uma alteração de código.
+- Informe o que foi testado e o que não foi.
+- Ao descrever dados, indique o arquivo, o número de registros e como o valor foi obtido.</code></pre></div>
+<p>A marca A DEFINIR é deliberada. Uma lacuna declarada leva o agente a perguntar, enquanto uma lacuna silenciosa o leva a supor. O arquivo muda com o projeto, e cada definição nova substitui uma pendência.</p>
+<div class="nota"><b>O que o arquivo não faz</b>As instruções orientam o agente, mas não o impedem de descumpri-las. A proteção efetiva vem das permissões, do <code>.gitignore</code> e da conferência humana.</div>
+<div class="cod"><div><span>Registrar o contexto</span><button type="button">Copiar</button></div><pre><code>git add CLAUDE.md
+git commit -m "Adiciona contexto inicial do agente"
+git push</code></pre></div>
+<h2 id="s8">8. Explorar os dados com o agente</h2>
+<div class="nota al"><b>Antes de abrir dados reais</b>O <code>.gitignore</code> impede o envio ao GitHub, mas não a leitura pelo agente. O que ele lê pode ser enviado ao provedor do serviço. Use dados do parceiro somente com autorização, sem credenciais e, sempre que possível, anonimizados.</div>
+<p>Enquanto o parceiro não é definido, a aula usa uma <a href="../dados/atendimentos.csv" download>base simulada de atendimentos</a>. Todos os registros são fictícios, e a base contém problemas inseridos de propósito. Quando os dados do parceiro chegarem, basta trocar o arquivo: o procedimento é o mesmo.</p>
+<p>Salve o arquivo em <code>dados/atendimentos.csv</code> e faça o pedido abaixo. Ele aplica as três perguntas da seção 2.</p>
+<div class="cod"><div><span>Pedido ao agente</span><button type="button">Copiar</button></div><pre><code>Leia dados/atendimentos.csv sem alterar o arquivo.
+
+Objetivo: descrever a base para que o grupo decida o que o dashboard pode mostrar.
+
+Entregue, em docs/dados.md:
+1. número de registros e de colunas;
+2. uma tabela com nome, tipo e significado provável de cada coluna;
+3. valores ausentes, duplicados, inválidos ou inconsistentes, com a contagem;
+4. colunas que contêm dados pessoais;
+5. perguntas que só o parceiro pode responder.
+
+Limites: não corrija os dados, não crie telas e não copie dados pessoais para o documento. Marque como suposição tudo o que não puder ser confirmado no arquivo.
+
+Verificação: para cada número, informe como foi obtido. Apresente o plano antes de gravar o documento.</code></pre></div>
+<p>Leia o plano antes de aprovar. Se ele incluir correção dos dados ou criação de telas, recuse e aponte o limite descumprido.</p>
+<h2 id="s9">9. Conferir antes de aceitar</h2>
+<p>Conferir significa obter o mesmo resultado por outro caminho. Perguntar ao agente se ele tem certeza não é conferência, pois a resposta vem da mesma fonte. Os comandos abaixo leem o arquivo diretamente. No macOS, uma planilha com filtros cumpre o mesmo papel.</p>
+<div class="cod"><div><span>PowerShell</span><button type="button">Copiar</button></div><pre><code>$d = @(Import-Csv dados/atendimentos.csv -Delimiter ';' -Encoding UTF8)
+
+# registros e colunas
+$d.Count
+($d[0].PSObject.Properties | Measure-Object).Count
+
+# identificadores que se repetem
+$d | Group-Object id_atendimento | Where-Object Count -gt 1
+
+# datas de abertura que não existem no calendário
+$d | Where-Object { -not ($_.data_abertura -as [datetime]) } |
+  Select-Object id_atendimento, data_abertura
+
+# grafias da mesma categoria
+$d | Group-Object categoria -CaseSensitive | Select-Object Name, Count
+
+# valores ausentes em satisfação, por status
+$d | Where-Object { $_.satisfacao -eq '' } | Group-Object status | Select-Object Name, Count
+
+# amostra para comparar com o documento do agente
+$d | Get-Random -Count 5</code></pre></div>
+<p>Os comandos não cobrem todos os problemas da base. O grupo deve propor ao menos duas verificações próprias, como comparar datas de abertura e fechamento ou procurar valores fora da escala esperada.</p>
+<h3>Registrar a decisão</h3>
+<div class="tab"><table><thead><tr><th scope="col">Situação</th><th scope="col">Quando usar</th></tr></thead><tbody><tr><td>Confirmada</td><td>A verificação independente chegou ao mesmo resultado</td></tr><tr><td>Corrigida</td><td>A afirmação estava errada ou incompleta, e o valor certo foi registrado</td></tr><tr><td>Rejeitada</td><td>Não há evidência no arquivo que a sustente</td></tr></tbody></table></div>
+<p>Há afirmações que o arquivo não permite decidir. O significado de uma coluna, por exemplo, pode parecer óbvio e ainda assim depender do parceiro. Essas dúvidas vão para a lista de perguntas.</p>
+<h3>Modelo do documento</h3>
+<div class="cod"><div><span>docs/dados.md</span><button type="button">Copiar</button></div><pre><code># Dados do projeto
+
+- Arquivo: dados/atendimentos.csv
+- Origem: base simulada para a Aula 1
+- Conferido por: (nomes) em (data)
+
+## Colunas
+| Coluna | Tipo | Significado | Situação |
+|---|---|---|---|
+
+## Problemas encontrados
+| Problema | Contagem | Como foi conferido |
+|---|---|---|
+
+## Conferência das afirmações do agente
+| Afirmação | Situação | Evidência |
+|---|---|---|
+
+## Perguntas ao parceiro
+1.</code></pre></div>
+<div class="cod"><div><span>Registrar no repositório</span><button type="button">Copiar</button></div><pre><code>git add docs/dados.md
+git commit -m "Documenta a base e a conferência inicial"
+git push</code></pre></div>
+<h2 id="s10">10. Erros recorrentes</h2>
+<div class="tab"><table><thead><tr><th scope="col">Sintoma</th><th scope="col">Causa provável</th><th scope="col">Correção</th></tr></thead><tbody><tr><td><code>gh</code> ou <code>git</code> não é reconhecido</td><td>O terminal foi aberto antes da instalação, ou ela não terminou</td><td>Abrir um novo terminal. Se persistir, reinstalar e ler a mensagem do <code>winget</code></td></tr><tr><td><code>Add-Content</code> não é reconhecido</td><td>O terminal é o Prompt de Comando (CMD)</td><td>Digitar <code>powershell</code>. A linha deve começar com <code>PS</code></td></tr><tr><td><code>not a git repository</code></td><td>O <code>git init</code> não foi executado nesta pasta</td><td>Conferir a pasta e executar <code>git init -b main</code></td></tr><tr><td><code>does not have a commit checked out</code></td><td>Há outro repositório vazio dentro do projeto</td><td>Localizar a pasta indicada, conferir se contém só <code>.git</code> e removê-la</td></tr><tr><td>O build falha com arquivo em uso</td><td>O Blazor está em execução</td><td>Encerrar com <code>Ctrl+C</code> antes de compilar</td></tr><tr><td>O agente gravou arquivos sem perguntar</td><td>O modo automático está ativo</td><td>Alternar o modo com <code>Shift+Tab</code> e revisar com <code>git diff</code></td></tr><tr><td>O endereço do repositório responde 404</td><td>O repositório é privado e a conta não tem acesso</td><td>Adicionar a pessoa em <b>Settings > Collaborators</b></td></tr></tbody></table></div>
+<h2 id="s11">11. Entregável e checklist</h2>
+<p>O artefato <b>Repositório do Projeto e Contexto do Agente</b> é cobrado na sprint 1.</p>
+<div class="tab"><table><thead><tr><th scope="col">Item</th><th scope="col">Condição mínima</th></tr></thead><tbody><tr><td>Repositório</td><td>Privado, acessível ao grupo e ao professor, sem arquivos de dados</td></tr><tr><td>Aplicação</td><td><code>dotnet build</code> termina sem erros e a página inicial abre no navegador</td></tr><tr><td>Arquivo de contexto</td><td>Contém contexto, regras sobre dados, limites e verificação, com pendências marcadas</td></tr><tr><td><code>docs/dados.md</code></td><td>Descreve a base e registra a conferência das afirmações do agente</td></tr></tbody></table></div>
+<ul class="check"><li><label><input type="checkbox"><span>O repositório é privado e o professor tem acesso</span></label></li><li><label><input type="checkbox"><span><code>git status</code> não mostra arquivos pendentes</span></label></li><li><label><input type="checkbox"><span>Nenhum arquivo de <code>dados/</code> está no GitHub</span></label></li><li><label><input type="checkbox"><span>A aplicação compila e abre no navegador</span></label></li><li><label><input type="checkbox"><span>O arquivo de contexto foi revisado pelo grupo</span></label></li><li><label><input type="checkbox"><span>As pendências estão marcadas como A DEFINIR</span></label></li><li><label><input type="checkbox"><span>Cada afirmação sobre os dados tem situação e evidência</span></label></li><li><label><input type="checkbox"><span>As perguntas ao parceiro foram registradas</span></label></li></ul>
+<p><b>Próxima etapa do preparo:</b> na semana 3, o grupo recebe a conta de nuvem em que a solução vai rodar até a entrega.</p>
+<h2 id="s12">12. Referências</h2>
+<ul><li><a href="https://dotnet.microsoft.com/download">Microsoft. Downloads do .NET</a></li><li><a href="https://dotnet.microsoft.com/platform/support/policy/dotnet-core">Microsoft. Política de suporte do .NET</a></li><li><a href="https://learn.microsoft.com/aspnet/core/blazor/">Microsoft Learn. Documentação do ASP.NET Core Blazor</a></li><li><a href="https://git-scm.com/book/pt-br/v2">Chacon, S.; Straub, B. Pro Git</a></li><li><a href="https://cli.github.com/manual/">GitHub CLI. Manual</a></li><li><a href="https://code.claude.com/docs/en/setup">Anthropic. Instalação do Claude Code</a></li><li><a href="https://code.claude.com/docs/en/memory">Anthropic. Memória e arquivos de contexto no Claude Code</a></li><li><a href="https://agents.md/">AGENTS.md. Formato aberto de contexto para agentes</a></li><li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm">Brasil. Lei nº 13.709/2018 (LGPD)</a></li></ul>
+</article></div>
+</main>
+<footer><div class="larg"><p>Material elaborado pelo Prof. Dr. Edson Melo de Souza para o Inteli.</p><p>Organização das páginas baseada no <a href="https://afonsolelis.github.io/aulas/">acervo de aulas do Prof. Afonso Brandão</a>.</p></div></footer>
+<script src="../js/aulas.js"></script>
+</body>
+</html>
