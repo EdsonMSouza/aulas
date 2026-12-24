@@ -23,9 +23,13 @@ if (palco) {
   const ajustar = () => {
     const h = innerHeight - document.querySelector('.ctl').offsetHeight;
     const k = Math.min(innerWidth / 1280, h / 720);
+    // O palco acompanha a proporção da janela, dentro de limites que preservam a leitura.
+    const w = Math.min(innerWidth / k, 1760), a = Math.min(h / k, 1000);
+    palco.style.width = w + 'px';
+    palco.style.height = a + 'px';
     palco.style.transform = `scale(${k})`;
-    palco.style.left = (innerWidth - 1280 * k) / 2 + 'px';
-    palco.style.top = (h - 720 * k) / 2 + 'px';
+    palco.style.left = (innerWidth - w * k) / 2 + 'px';
+    palco.style.top = (h - a * k) / 2 + 'px';
   };
   document.querySelector('#ant').onclick = () => ir(i - 1);
   document.querySelector('#prox').onclick = () => ir(i + 1);

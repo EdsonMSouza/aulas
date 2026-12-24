@@ -6,7 +6,7 @@ Site de aulas criado por Edson Melo de Souza para o Inteli. É composto por pág
 
 | Caminho | Conteúdo |
 |---|---|
-| `index.html` | Entrada do portal, com menu lateral |
+| `index.html` | Página inicial, com apresentação geral, agenda e módulos |
 | `pages/modulo.html` | Página do módulo, com as aulas por sprint |
 | `pages/` | Primeiro ano, Autoestudos, Exec, Diversos, Inteli Camp, Tutorial GitLab e Professor |
 | `slides/aula-NN.html` | Slides |
@@ -35,4 +35,4 @@ Este repositório é público. Não inclua gabaritos, provas, dados de parceiros
 
 ## Crédito
 
-A organização do portal e das páginas (módulo por sprint e três documentos por aula) é baseada no acervo de aulas do Prof. Afonso Brandão: https://afonsolelis.github.io/aulas/. A programação de 2027 das páginas Exec, Primeiro ano e Inteli Camp foi consultada nesse acervo e remete a ele. Os textos e o código deste repositório são próprios.
+A organização das aulas é própria e baseada na organização do Prof. Afonso Brandão: https://afonsolelis.github.io/aulas/. A programação de 2027 das páginas Exec, Primeiro ano e Inteli Camp foi consultada nesse acervo e remete a ele. Os textos e o código deste repositório são próprios.

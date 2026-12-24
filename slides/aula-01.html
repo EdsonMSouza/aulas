@@ -5,33 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Edson Melo de Souza">
 <title>Aula 01 | Slides | Repositório do Projeto e Contexto do Agente</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 10%22><rect width=%2210%22 height=%2210%22 fill=%22%232e2640%22/><rect x=%223%22 y=%223%22 width=%224%22 height=%224%22 fill=%22%2389cea5%22/></svg>">
-<link rel="stylesheet" href="../css/aulas.css?v=f686c2af">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 10%22><rect width=%2210%22 height=%2210%22 fill=%22%2320303c%22/><rect x=%223%22 y=%223%22 width=%224%22 height=%224%22 fill=%22%23a3162e%22/></svg>">
+<link rel="stylesheet" href="../css/aulas.css?v=df085b7a">
 </head>
 <body class="deck">
 <main class="palco">
-<section class="s capa" aria-label="Slide 1"><span class="rotulo">Inteli · Aula 01 · Sprint 1</span><h1>Repositório do Projeto e Contexto do Agente</h1><p>Edson Melo de Souza</p><p>Organização baseada no <a href="https://afonsolelis.github.io/aulas/">acervo de aulas do Prof. Afonso Brandão</a></p><div class="logo"><img src="../images/logo.png" alt="Inteli" width="1031" height="564"></div></section>
-<section class="s" aria-label="Slide 2"><h2>O que você vai fazer hoje</h2><ol><li>Configurar o repositório do projeto com o agente de código</li><li>Escrever o arquivo de contexto inicial</li><li>Explorar e documentar os dados com o agente</li><li>Conferir cada saída antes de aceitá-la</li></ol>
-<div class="nota"><b>Onde isso é cobrado</b>Repositório do Projeto e Contexto do Agente (sprint 1)</div>
+<section class="s capa" aria-label="Slide 1"><span class="rotulo">Inteli · Aula 01 · Sprint 1</span><h1>Repositório do Projeto e Contexto do Agente</h1><p>Edson Melo de Souza</p><p>Baseado na <a href="https://afonsolelis.github.io/aulas/">organização de aulas do Prof. Afonso Brandão</a></p><div class="logo"><img src="../images/logo.png" alt="Inteli" width="1031" height="564"></div></section>
+<section class="s" aria-label="Slide 2"><h2>O que você vai fazer hoje</h2><p class="lide">O encontro vale para o entregável Repositório do Projeto e Contexto do Agente (sprint 1).</p>
+<ol class="passos"><li><h3>Configurar</h3><p>O repositório do projeto, com o agente de código</p></li><li><h3>Escrever</h3><p>O arquivo de contexto inicial</p></li><li><h3>Explorar</h3><p>Os dados, com a ajuda do agente, e documentar o que foi encontrado</p></li><li><h3>Conferir</h3><p>Cada saída, antes de aceitá-la</p></li></ol>
 </section>
-<section class="s" aria-label="Slide 3"><h2>120 minutos</h2><div class="tab"><table><thead><tr><th scope="col">Minutos</th><th scope="col">Bloco</th></tr></thead><tbody><tr><td>0 a 5</td><td>Abertura e objetivo</td></tr><tr><td>5 a 20</td><td>Do pedido vago à especificação</td></tr><tr><td>20 a 55</td><td>Ambiente e repositório</td></tr><tr><td>55 a 75</td><td>Arquivo de contexto</td></tr><tr><td>75 a 105</td><td>Exploração dos dados com o agente</td></tr><tr><td>105 a 115</td><td>Conferência entre grupos</td></tr><tr><td>115 a 120</td><td>Fechamento e entregável</td></tr></tbody></table></div>
+<section class="s" aria-label="Slide 3"><h2>120 minutos</h2><p class="lide">Ambiente e dados ocupam mais da metade do encontro.</p>
+<ol class="gantt"><li style="--i:0;--m:5"><span>0 a 5</span><b>Abertura e objetivo</b><i></i></li><li style="--i:5;--m:15"><span>5 a 20</span><b>Do pedido vago à especificação</b><i></i></li><li style="--i:20;--m:35"><span>20 a 55</span><b>Ambiente e repositório</b><i></i></li><li style="--i:55;--m:20"><span>55 a 75</span><b>Arquivo de contexto</b><i></i></li><li style="--i:75;--m:30"><span>75 a 105</span><b>Exploração dos dados com o agente</b><i></i></li><li style="--i:105;--m:10"><span>105 a 115</span><b>Conferência entre grupos</b><i></i></li><li style="--i:115;--m:5"><span>115 a 120</span><b>Fechamento e entregável</b><i></i></li></ol>
 </section>
-<section class="s" aria-label="Slide 4"><h2>O agente escreve o código em poucas horas. O que sobra para o engenheiro?</h2><p class="grande">Dizer o que construir, em que limites e como verificar o resultado.</p><p>O agente preenche cada lacuna do pedido com o que lhe parece mais provável. Uma lacuna vira uma decisão tomada sem o grupo.</p>
+<section class="s" aria-label="Slide 4"><h2>O agente escreve o código em poucas horas. O que sobra para o engenheiro?</h2><p class="lide">O agente preenche cada lacuna do pedido com o que lhe parece mais provável. Uma lacuna vira uma decisão tomada sem o grupo.</p>
+<div class="corpo c3"><div class="ct"><h3>O que construir</h3><p>O resultado esperado, descrito de forma que outra pessoa entenda o mesmo.</p></div>
+<div class="ct"><h3>Em que limites</h3><p>O que o agente pode usar, o que não pode alterar e quando deve perguntar.</p></div>
+<div class="ct rb"><h3>Como verificar</h3><p>A evidência que permite aceitar ou recusar o resultado.</p></div></div>
 </section>
-<section class="s" aria-label="Slide 5"><h2>Um pedido verificável responde a três perguntas</h2><div class="tab"><table><thead><tr><th scope="col"></th><th scope="col">Pedido vago</th><th scope="col">Pedido especificado</th></tr></thead><tbody><tr><td>O que construir</td><td>Faça um dashboard de atendimentos</td><td>Mostre os atendimentos concluídos por unidade e por mês</td></tr><tr><td>Limites</td><td>Não informa</td><td>Use só <code>dados/atendimentos.csv</code>, sem alterá-lo</td></tr><tr><td>Verificação</td><td>Não informa</td><td>O total deve coincidir com a contagem direta no arquivo</td></tr></tbody></table></div>
+<section class="s" aria-label="Slide 5"><h2>Um pedido verificável responde a três perguntas</h2>
+<div class="tab"><table><thead><tr><th scope="col"></th><th scope="col">Pedido vago</th><th scope="col">Pedido especificado</th></tr></thead><tbody><tr><td>O que construir</td><td>Faça um dashboard de atendimentos</td><td>Mostre os atendimentos concluídos por unidade e por mês</td></tr><tr><td>Limites</td><td>Não informa</td><td>Use só <code>dados/atendimentos.csv</code>, sem alterar o arquivo</td></tr><tr><td>Verificação</td><td>Não informa</td><td>O total deve coincidir com a contagem direta no arquivo</td></tr></tbody></table></div>
 </section>
-<section class="s" aria-label="Slide 6"><h2>Exercício: reescreva este pedido</h2><p class="grande">“Crie uma tela com os indicadores principais.”</p><ol><li>Responda às três perguntas (5 min)</li><li>Troque com outro grupo (3 min)</li><li>Marque o que ainda permite mais de uma interpretação</li></ol>
+<section class="s" aria-label="Slide 6"><h2>Exercício: reescreva este pedido</h2>
+<div class="corpo c2"><p class="grande">“Crie uma tela com os indicadores principais.”</p>
+<ol class="passos pilha"><li><h3>Responda às três perguntas</h3><p>5 minutos</p></li><li><h3>Troque com outro grupo</h3><p>3 minutos</p></li><li><h3>Marque as ambiguidades</h3><p>O que ainda permite mais de uma interpretação?</p></li></ol></div>
 </section>
-<section class="s" aria-label="Slide 7"><h2>O ambiente local é a primeira metade do preparo</h2><div class="dois"><div><h3>Hoje, na sua máquina</h3><ul><li>Repositório privado no GitHub</li><li>Blazor em .NET <span data-net>11</span></li><li>Agente de código</li></ul>
-</div><div><h3>Na semana 3, na nuvem</h3><ul><li>Conta de nuvem do projeto</li><li>A solução roda ali até a entrega</li><li>O repositório é o ponto de partida</li></ul>
-</div></div></section>
-<section class="s" aria-label="Slide 8"><h2>Antes de começar, confira as ferramentas</h2><div class="cod"><div><span>Novo PowerShell, sem administrador</span><button type="button">Copiar</button></div><pre><code>git --version
+<section class="s" aria-label="Slide 7"><h2>O ambiente local é a primeira metade do preparo</h2><p class="lide">O repositório deve estar organizado desde já: é a partir dele que a aplicação chegará à nuvem.</p>
+<div class="corpo c2"><div class="ct"><h3>Hoje, na sua máquina</h3><ul><li>Repositório privado no GitHub</li><li>Blazor em .NET <span data-net>11</span></li><li>Agente de código</li></ul></div>
+<div class="ct rb"><h3>Na semana 3, na nuvem</h3><ul><li>Conta de nuvem do projeto</li><li>A solução roda ali até a entrega</li><li>O repositório é o ponto de partida</li></ul></div></div>
+</section>
+<section class="s" aria-label="Slide 8"><h2>Antes de começar, confira as ferramentas</h2>
+<div class="corpo c73"><div class="cod"><div><span>Novo PowerShell, sem administrador</span><button type="button">Copiar</button></div><pre><code>git --version
 dotnet --version
 gh --version
 claude --version</code></pre></div>
-<ul><li>A linha deve começar com <code>PS</code></li><li>Cada comando deve exibir uma versão</li><li>Git instala como administrador, Claude Code não</li></ul>
+<div class="ct"><h3>O que observar</h3><ul><li>A linha deve começar com <code>PS</code></li><li>Cada comando deve exibir uma versão</li><li>Git instala como administrador, Claude Code não</li></ul></div></div>
 </section>
-<section class="s" aria-label="Slide 9"><h2>Crie o projeto</h2><div class="cod"><div><span>PowerShell</span><button type="button">Copiar</button></div><pre><code>mkdir C:\projetos\dashboard-parceiro
+<section class="s" aria-label="Slide 9"><h2>Crie o projeto</h2><p class="lide">Uma pessoa do grupo executa. As demais acompanham e, depois da publicação, clonam o repositório.</p>
+<div class="cod"><div><span>PowerShell</span><button type="button">Copiar</button></div><pre><code>mkdir C:\projetos\dashboard-parceiro
 cd C:\projetos\dashboard-parceiro
 git init -b main
 dotnet new gitignore
@@ -41,55 +51,73 @@ dotnet new sln
 dotnet new blazor -n Dashboard -o src/Dashboard --interactivity Server
 dotnet sln add src/Dashboard</code></pre></div>
 </section>
-<section class="s" aria-label="Slide 10"><h2>Pare e confira três sinais</h2><div class="tab"><table><thead><tr><th scope="col">Comando</th><th scope="col">O que deve aparecer</th></tr></thead><tbody><tr><td><code>git init -b main</code></td><td><code>Initialized empty Git repository</code></td></tr><tr><td><code>git check-ignore dados/teste.csv</code></td><td><code>dados/teste.csv</code></td></tr><tr><td><code>dotnet run --project src/Dashboard</code></td><td><code>Now listening on</code>, e o Counter responde ao clique</td></tr></tbody></table></div>
-<div class="nota"><b>Antes de compilar de novo</b>Encerre a aplicação com <code>Ctrl+C</code>.</div>
+<section class="s" aria-label="Slide 10"><h2>Pare e confira três sinais</h2><p class="lide">Antes de compilar de novo, encerre a aplicação com <code>Ctrl+C</code>.</p>
+<div class="tab"><table><thead><tr><th scope="col">Comando</th><th scope="col">O que deve aparecer</th></tr></thead><tbody><tr><td><code>git init -b main</code></td><td><code>Initialized empty Git repository</code></td></tr><tr><td><code>git check-ignore dados/teste.csv</code></td><td><code>dados/teste.csv</code></td></tr><tr><td><code>dotnet run --project src/Dashboard</code></td><td><code>Now listening on</code>, e o Counter responde ao clique</td></tr></tbody></table></div>
 </section>
-<section class="s" aria-label="Slide 11"><h2>Publique como repositório privado</h2><div class="cod"><div><span>PowerShell</span><button type="button">Copiar</button></div><pre><code>git add .
+<section class="s" aria-label="Slide 11"><h2>Publique como repositório privado</h2>
+<div class="corpo l2"><div class="cod"><div><span>PowerShell</span><button type="button">Copiar</button></div><pre><code>git add .
 git status
 git commit -m "Estrutura inicial do projeto"
 gh repo create dashboard-parceiro --private --source=. --push</code></pre></div>
-<ul><li>Leia o <code>git status</code>: sem <code>dados/</code>, <code>bin/</code> ou <code>obj/</code></li><li>Adicione o grupo e o professor em <b>Settings > Collaborators</b></li></ul>
+<div class="corpo c2"><div class="ct"><h3>Antes do commit</h3><p>Leia o <code>git status</code>: a lista não pode conter <code>dados/</code>, <code>bin/</code> ou <code>obj/</code>.</p></div>
+<div class="ct"><h3>Depois da publicação</h3><p>Adicione o grupo e o professor em <b>Settings > Collaborators</b>.</p></div></div></div>
 </section>
-<section class="s" aria-label="Slide 12"><h2>O agente deduz uma parte. O resto depende de você</h2><div class="tab"><table><thead><tr><th scope="col">O agente consegue deduzir</th><th scope="col">Só o grupo pode informar</th></tr></thead><tbody><tr><td>Tecnologias e versões</td><td>Objetivo e usuários do dashboard</td></tr><tr><td>Comandos de compilação e execução</td><td>Significado dos dados do parceiro</td></tr><tr><td>Organização das pastas</td><td>O que o agente não pode fazer</td></tr><tr><td>Ausência de testes</td><td>Como o resultado será aceito</td></tr></tbody></table></div>
-<p><br>Gere a primeira versão com <code>/init</code> e revise.</p>
+<section class="s" aria-label="Slide 12"><h2>O agente deduz uma parte. O resto depende de você</h2><p class="lide">Gere a primeira versão com <code>/init</code> e revise.</p>
+<div class="corpo c2"><div class="ct"><h3>O agente consegue deduzir</h3><ul><li>Tecnologias e versões</li><li>Comandos de compilação e execução</li><li>Organização das pastas</li><li>Ausência de testes</li></ul></div>
+<div class="ct rb"><h3>Só o grupo pode informar</h3><ul><li>Objetivo e usuários do dashboard</li><li>Significado dos dados do parceiro</li><li>O que o agente não pode fazer</li><li>Como o resultado será aceito</li></ul></div></div>
 </section>
-<section class="s" aria-label="Slide 13"><h2>Quatro blocos que o contexto precisa ter</h2><div class="tab"><table><thead><tr><th scope="col">Bloco</th><th scope="col">Exemplo de regra</th></tr></thead><tbody><tr><td>Contexto</td><td>Não presuma itens marcados como A DEFINIR. Pergunte antes</td></tr><tr><td>Dados</td><td>Os arquivos de <code>dados/</code> nunca entram em commits</td></tr><tr><td>Limites</td><td>Não faça commit ou push sem autorização</td></tr><tr><td>Verificação</td><td>Informe o que foi testado e o que não foi</td></tr></tbody></table></div>
-<div class="nota"><b>O arquivo orienta, mas não impede</b>A proteção vem das permissões, do <code>.gitignore</code> e da sua conferência.</div>
+<section class="s" aria-label="Slide 13"><h2>Quatro blocos que o contexto precisa ter</h2><p class="lide">O arquivo orienta, mas não impede. A proteção vem das permissões, do <code>.gitignore</code> e da sua conferência.</p>
+<div class="corpo c2 q"><div class="ct"><h3>Contexto</h3><p>Não presuma itens marcados como A DEFINIR. Pergunte antes.</p></div>
+<div class="ct"><h3>Dados</h3><p>Os arquivos de <code>dados/</code> nunca entram em commits.</p></div>
+<div class="ct"><h3>Limites</h3><p>Não faça commit ou push sem autorização.</p></div>
+<div class="ct rb"><h3>Verificação</h3><p>Informe o que foi testado e o que não foi.</p></div></div>
 </section>
-<section class="s" aria-label="Slide 14"><h2>Antes de mostrar dados ao agente</h2><ul><li>O <code>.gitignore</code> impede o envio ao GitHub, não a leitura pelo agente</li><li>O que o agente lê pode ser enviado ao provedor do serviço</li><li>Dados do parceiro exigem autorização</li></ul>
-<div class="nota"><b>Hoje usamos uma base simulada</b>Todos os registros são fictícios, e há problemas inseridos de propósito. Encontre-os.</div>
+<section class="s" aria-label="Slide 14"><h2>Antes de mostrar dados ao agente</h2><p class="lide">Hoje usamos uma base simulada. Todos os registros são fictícios, e há problemas inseridos de propósito. Encontre-os.</p>
+<div class="corpo c3"><div class="ct"><h3>Leitura</h3><p>O <code>.gitignore</code> impede o envio ao GitHub, não a leitura pelo agente.</p></div>
+<div class="ct"><h3>Envio</h3><p>O que o agente lê pode ser enviado ao provedor do serviço.</p></div>
+<div class="ct rb"><h3>Autorização</h3><p>Dados do parceiro exigem autorização.</p></div></div>
 </section>
-<section class="s" aria-label="Slide 15"><h2>Peça a exploração com objetivo, limites e verificação</h2><div class="cod"><div><span>Versão resumida. O pedido completo está no material</span><button type="button">Copiar</button></div><pre><code>Leia dados/atendimentos.csv sem alterar o arquivo.
+<section class="s" aria-label="Slide 15"><h2>Peça a exploração com objetivo, limites e verificação</h2><p class="lide">Leia o plano. Se ele ultrapassar um limite, recuse.</p>
+<div class="cod"><div><span>Versão resumida. O pedido completo está no material</span><button type="button">Copiar</button></div><pre><code>Leia dados/atendimentos.csv sem alterar o arquivo.
 Descreva em docs/dados.md: registros, colunas, problemas,
 dados pessoais e perguntas ao parceiro.
 Não corrija os dados nem crie telas.
 Para cada número, informe como foi obtido.
 Apresente o plano antes de gravar.</code></pre></div>
-<p>Leia o plano. Se ele ultrapassar um limite, recuse.</p>
 </section>
-<section class="s" aria-label="Slide 16"><h2>Conferir é chegar ao resultado por outro caminho</h2><div class="cod"><div><span>PowerShell</span><button type="button">Copiar</button></div><pre><code>$d = @(Import-Csv dados/atendimentos.csv -Delimiter ';' -Encoding UTF8)
+<section class="s" aria-label="Slide 16"><h2>Conferir é chegar ao resultado por outro caminho</h2><p class="lide">Perguntar ao agente se ele tem certeza não é conferência. Proponha ao menos duas verificações próprias.</p>
+<div class="cod"><div><span>PowerShell</span><button type="button">Copiar</button></div><pre><code>$d = @(Import-Csv dados/atendimentos.csv -Delimiter ';' -Encoding UTF8)
+# quantos registros existem
 $d.Count
+
+# identificadores que se repetem
 $d | Group-Object id_atendimento | Where-Object Count -gt 1
+
+# grafias diferentes da mesma categoria
 $d | Group-Object categoria -CaseSensitive</code></pre></div>
-<p>Perguntar ao agente se ele tem certeza não é conferência.</p>
-<p>Proponha ao menos duas verificações próprias.</p>
 </section>
-<section class="s" aria-label="Slide 17"><h2>Classifique cada afirmação do agente</h2><div class="tab"><table><thead><tr><th scope="col">Situação</th><th scope="col">Quando usar</th></tr></thead><tbody><tr><td>Confirmada</td><td>Outra verificação chegou ao mesmo resultado</td></tr><tr><td>Corrigida</td><td>Estava errada ou incompleta, e o valor certo foi registrado</td></tr><tr><td>Rejeitada</td><td>Não há evidência no arquivo</td></tr></tbody></table></div>
-<p><br>Se o arquivo não permite decidir, a dúvida vira pergunta ao parceiro.</p>
+<section class="s" aria-label="Slide 17"><h2>Classifique cada afirmação do agente</h2><p class="lide">Se o arquivo não permite decidir, a dúvida vira pergunta ao parceiro.</p>
+<div class="corpo c3"><div class="ct"><h3>Confirmada</h3><p>Outra verificação chegou ao mesmo resultado.</p></div>
+<div class="ct"><h3>Corrigida</h3><p>Estava errada ou incompleta, e o valor certo foi registrado.</p></div>
+<div class="ct rb"><h3>Rejeitada</h3><p>Não há evidência no arquivo.</p></div></div>
 </section>
-<section class="s" aria-label="Slide 18"><h2>Troque de grupo e refaça uma verificação</h2><ol><li>Escolha um número do documento do outro grupo</li><li>Obtenha o valor sem consultar o agente</li><li>Se houver divergência, descubra qual definição a explica</li></ol>
-<div class="nota"><b>10 minutos</b>Registre a divergência em <code>docs/dados.md</code>.</div>
+<section class="s" aria-label="Slide 18"><h2>Troque de grupo e refaça uma verificação</h2><p class="lide">10 minutos. Registre a divergência em <code>docs/dados.md</code>.</p>
+<ol class="passos"><li><h3>Escolha</h3><p>Um número do documento do outro grupo</p></li><li><h3>Obtenha</h3><p>O valor, sem consultar o agente</p></li><li><h3>Explique</h3><p>Se houver divergência, descubra qual definição a causa</p></li></ol>
 </section>
-<section class="s" aria-label="Slide 19"><h2>O que entregar na sprint 1</h2><div class="tab"><table><thead><tr><th scope="col">Item</th><th scope="col">Condição mínima</th></tr></thead><tbody><tr><td>Repositório</td><td>Privado, acessível ao grupo e ao professor, sem arquivos de dados</td></tr><tr><td>Aplicação</td><td><code>dotnet build</code> termina sem erros e a página inicial abre no navegador</td></tr><tr><td>Arquivo de contexto</td><td>Contém contexto, regras sobre dados, limites e verificação, com pendências marcadas</td></tr><tr><td><code>docs/dados.md</code></td><td>Descreve a base e registra a conferência das afirmações do agente</td></tr></tbody></table></div>
+<section class="s" aria-label="Slide 19"><h2>O que entregar na sprint 1</h2>
+<div class="tab"><table><thead><tr><th scope="col">Item</th><th scope="col">Condição mínima</th></tr></thead><tbody><tr><td>Repositório</td><td>Privado, acessível ao grupo e ao professor, sem arquivos de dados</td></tr><tr><td>Aplicação</td><td><code>dotnet build</code> termina sem erros e a página inicial abre no navegador</td></tr><tr><td>Arquivo de contexto</td><td>Contém contexto, regras sobre dados, limites e verificação, com pendências marcadas</td></tr><tr><td><code>docs/dados.md</code></td><td>Descreve a base e registra a conferência das afirmações do agente</td></tr></tbody></table></div>
 </section>
-<section class="s" aria-label="Slide 20"><h2>Para fechar</h2><ul><li>Que decisão o agente teria tomado sozinho?</li><li>Qual afirmação precisou ser corrigida?</li><li>Que pergunta só o parceiro responde?</li></ul>
-<div class="nota"><b>Próxima etapa do preparo</b>Na semana 3, o grupo recebe a conta de nuvem do projeto.</div>
+<section class="s" aria-label="Slide 20"><h2>Para fechar</h2><p class="lide">Na semana 3, o grupo recebe a conta de nuvem do projeto.</p>
+<div class="corpo c3"><p class="grande">Que decisão o agente teria tomado sozinho?</p>
+<p class="grande">Qual afirmação precisou ser corrigida?</p>
+<p class="grande">Que pergunta só o parceiro responde?</p></div>
 </section>
-<section class="s" aria-label="Slide 21"><h2>Sobre este encontro</h2><h3>Objetivo</h3><p>Configurar o repositório do projeto com o agente de código disponível ao grupo, escrever o arquivo de contexto inicial do repositório e usar o agente para explorar e documentar os dados do parceiro, conferindo cada saída antes de aceitá-la.</p>
-<h3>Estratégia</h3><p>Conversa curta sobre como especificar um pedido, prática guiada no repositório do grupo e exploração de uma base de dados com o agente, seguida de conferência entre grupos.</p>
-<h3>Material de apoio</h3><p><a href="../materiais/aula-01.html">Leitura completa, comandos e checklist</a></p></section>
+<section class="s" aria-label="Slide 21"><h2>Sobre este encontro</h2>
+<div class="corpo c2"><div class="ct"><h3>Objetivo</h3><p>Configurar o repositório do projeto com o agente de código disponível ao grupo, escrever o arquivo de contexto inicial do repositório e usar o agente para explorar e documentar os dados do parceiro, conferindo cada saída antes de aceitá-la.</p></div>
+<div class="ct"><h3>Estratégia</h3><p>Conversa curta sobre como especificar um pedido, prática guiada no repositório do grupo e exploração de uma base de dados com o agente, seguida de conferência entre grupos.</p><p><a href="../materiais/aula-01.html">Leitura completa, comandos e checklist</a></p></div></div>
+</section>
 </main>
 <div class="ctl"><a class="bt" href="../pages/modulo.html">Módulo</a><a class="bt so" href="../materiais/aula-01.html">Material</a><a class="bt so" href="../planos/aula-01.html">Plano</a><span id="pos"></span><button class="bt" id="ant" type="button">Anterior</button><button class="bt" id="prox" type="button">Próximo</button><button class="bt so" id="tela" type="button">Tela cheia</button></div>
-<script src="../js/aulas.js?v=635ca7f0"></script>
+<script src="../js/aulas.js?v=d78850bb"></script>
 </body>
 </html>

@@ -19,15 +19,18 @@ Páginas HTML estáticas em português do Brasil, publicadas no GitHub Pages. N�
 - Escrita acadêmica, direta e impessoal. Não use travessões: prefira vírgulas, parênteses ou dois-pontos.
 
 ## Páginas do portal
-- O menu lateral é repetido em `index.html` e em todas as páginas de `pages/`. Ao incluir ou renomear um item, altere todas.
+- A página inicial é geral: apresenta o site, a agenda e os módulos. Conteúdo de aulas específicas fica em `pages/modulo.html`.
+- O menu superior é repetido em `index.html` e em todas as páginas de `pages/`. Ao incluir ou renomear um item, altere todas.
 - A página Exec lista somente programas de 2027. Indique docente, situação e fonte. Não atribua a Edson Melo de Souza atividades de outros docentes.
 
 ## Crédito obrigatório
 - Edson Melo de Souza é o criador do site. O crédito ao Prof. Afonso Brandão, com link para o acervo dele, permanece no rodapé de todas as páginas e na capa dos slides. Não o remova.
 
 ## Visual
-- Estilo geek, mas sóbrio: títulos em fonte monoespaçada, cabeçalho roxo com malha de pontos (`cab heroi`) e códigos em bloco escuro.
+- Layout de periódico acadêmico: títulos em Source Serif 4, texto em Source Sans 3, fios pretos, vermelho escuro nos destaques e azul ardósia em figuras e códigos.
+- O layout é próprio. Não o aproxime do site do Prof. Afonso Brandão.
 - A barra `tempo` resume os 120 minutos. A soma dos valores de `--m` deve ser 120.
+- Slides ocupam a tela toda. Use `passos`, `gantt`, `corpo` com `c2`, `c3` ou `c73`, `ct` (quadro), `grande`, tabela ou código. Não deixe listas soltas no alto do slide.
 - Mostre uma imagem para aprovação antes de mudar o visual.
 
 ## Regras técnicas
