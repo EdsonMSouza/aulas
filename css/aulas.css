@@ -23,7 +23,7 @@ footer{border-top:1px solid var(--c3);padding:26px 0 40px;font-size:14px;color:v
 body.deck{background:var(--c1);overflow:hidden;height:100vh}.palco{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:0 0}
 .s{position:absolute;inset:0;background:#fff;padding:56px 72px 60px;visibility:hidden;font-size:29px;line-height:1.45}.s.on{visibility:visible}
 .s h1{font-size:64px;font-weight:700;letter-spacing:-.03em;margin:0 0 20px;max-width:1000px}.s h2{font-size:44px;margin:0 0 30px}.s p{margin:0 0 18px;max-width:1060px}.s li{margin:.42em 0}.s ul,.s ol{margin:0;padding-left:1.2em}.s table{font-size:26px}.s th,.s td{padding:11px 16px}.s .cod{margin:0 0 20px}.s .cod pre code{font-size:23px;line-height:1.5}.s .cod div{font-size:17px}.s .nota{font-size:26px;max-width:none;margin:22px 0 0}
-.s.capa{background:var(--roxo);color:#fff;display:flex;flex-direction:column;justify-content:center}.capa h1,.capa .rotulo{color:#fff}.capa .rotulo{font-size:21px}.capa p{font-size:28px;max-width:900px}
+.s.capa{background:var(--roxo);color:#fff;display:flex;flex-direction:column;justify-content:center}.capa h1,.capa .rotulo{color:#fff}.capa .rotulo{font-size:21px}.capa p{font-size:28px;max-width:900px}.capa a{color:#fff}.capa p+p{font-size:20px}
 .dois{display:grid;grid-template-columns:1fr 1fr;gap:44px}.dois h3{font-size:31px;margin:0 0 12px}.s .grande{font-size:37px;line-height:1.35;color:var(--roxo);font-weight:600}
 .ctl{position:fixed;bottom:0;left:0;right:0;display:flex;gap:8px;align-items:center;padding:8px 14px;background:#fff;border-top:1px solid var(--c3);font:500 13px var(--mono);z-index:9}.ctl .bt{padding:7px 11px;font-size:13px}.ctl span{margin-left:auto}
 @media(max-width:600px){.ctl .so{display:none}}

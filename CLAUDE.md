@@ -22,6 +22,9 @@ Páginas HTML estáticas em português do Brasil, publicadas no GitHub Pages. N�
 - O menu lateral é repetido em `index.html` e em todas as páginas de `pages/`. Ao incluir ou renomear um item, altere todas.
 - A página Exec lista somente programas de 2027. Indique docente, situação e fonte. Não atribua a Edson Melo de Souza atividades de outros docentes.
 
+## Crédito obrigatório
+- Edson Melo de Souza é o criador do site. O crédito ao Prof. Afonso Brandão, com link para o acervo dele, permanece no rodapé de todas as páginas e na capa dos slides. Não o remova.
+
 ## Regras técnicas
 - Use apenas as classes de `css/aulas.css`. Não crie estilos dentro das páginas.
 - A versão do .NET fica em `js/aulas.js`. Nas páginas, use `<span data-net></span>`.
