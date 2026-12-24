@@ -4,11 +4,11 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-PASTAS = ("slides", "materiais", "planos")
+PASTAS = ("slides", "materiais", "planos")  # três documentos por aula
 erros = []
 
-paginas = [RAIZ / "index.html"] + [p for d in PASTAS for p in sorted((RAIZ / d).glob("*.html"))]
-index = (RAIZ / "index.html").read_text(encoding="utf-8")
+paginas = [RAIZ / "index.html"] + [p for d in ("pages",) + PASTAS for p in sorted((RAIZ / d).glob("*.html"))]
+modulo = (RAIZ / "pages" / "modulo.html").read_text(encoding="utf-8")
 
 # Cada aula tem os três documentos e aparece na página do módulo.
 aulas = {p.name for d in PASTAS for p in (RAIZ / d).glob("aula-*.html")}
@@ -16,8 +16,8 @@ for nome in sorted(aulas):
     for d in PASTAS:
         if not (RAIZ / d / nome).exists():
             erros.append(f"{d}/{nome}: arquivo ausente")
-        if f'href="{d}/{nome}"' not in index:
-            erros.append(f"index.html: falta o link para {d}/{nome}")
+        if f'href="../{d}/{nome}"' not in modulo:
+            erros.append(f"pages/modulo.html: falta o link para {d}/{nome}")
 
 for p in paginas:
     t = p.read_text(encoding="utf-8")

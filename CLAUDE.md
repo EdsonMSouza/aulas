@@ -7,7 +7,7 @@ Páginas HTML estáticas em português do Brasil, publicadas no GitHub Pages. N�
 2. Apresente o conteúdo e o cronograma para aprovação antes de criar arquivos.
 3. Copie `modelos/plano.html`, `modelos/material.html` e `modelos/slides.html` para `planos/aula-NN.html`, `materiais/aula-NN.html` e `slides/aula-NN.html`, com dois dígitos em NN.
 4. Troque todo `NN` e todo texto entre colchetes. A Aula 01 é a referência de profundidade e tom.
-5. Acrescente o cartão da aula em `index.html`, na sprint correta, com os três links.
+5. Acrescente o cartão da aula em `pages/modulo.html`, na sprint correta, com os três links.
 6. Execute `python scripts/verificar.py` e corrija o que for apontado.
 
 ## Regras de conteúdo
@@ -17,6 +17,10 @@ Páginas HTML estáticas em português do Brasil, publicadas no GitHub Pages. N�
 - Os slides trazem uma ideia por tela. O detalhe fica no material.
 - Comandos e versões devem ser conferidos na documentação oficial. Diga o que não foi testado.
 - Escrita acadêmica, direta e impessoal. Não use travessões: prefira vírgulas, parênteses ou dois-pontos.
+
+## Páginas do portal
+- O menu lateral é repetido em `index.html` e em todas as páginas de `pages/`. Ao incluir ou renomear um item, altere todas.
+- A página Exec lista somente programas de 2027. Indique docente, situação e fonte. Não atribua a Edson Melo de Souza atividades de outros docentes.
 
 ## Regras técnicas
 - Use apenas as classes de `css/aulas.css`. Não crie estilos dentro das páginas.

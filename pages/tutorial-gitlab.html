@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Edson Melo de Souza">
+<title>Tutorial GitLab | Inteli</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 10%22><rect width=%2210%22 height=%2210%22 fill=%22%232e2640%22/><rect x=%223%22 y=%223%22 width=%224%22 height=%224%22 fill=%22%2389cea5%22/></svg>">
+<link rel="stylesheet" href="../css/aulas.css">
+</head>
+<body>
+<div class="portal">
+<div class="lateral"><nav aria-label="Portal"><a class="marca" href="../index.html">Inteli</a><ul><li><a href="../index.html">Módulos</a></li><li><a href="primeiro-ano.html">Primeiro ano</a></li><li><a href="autoestudos.html">Autoestudos</a></li><li><a href="exec.html">Exec</a></li><li><a href="diversos.html">Diversos</a></li><li><a href="inteli-camp.html">Inteli Camp</a></li><li><a href="tutorial-gitlab.html" aria-current=page>Tutorial GitLab</a></li><li><a href="professor.html">Professor</a></li></ul></nav></div>
+<main>
+<div class="cab"><div class="larg"><span class="rotulo">Inteli · Edson Melo de Souza</span><h1>Tutorial GitLab</h1><p>Do acesso ao primeiro envio no GitLab do Inteli.</p></div></div>
+<div class="larg">
+<h2 id="s1">1. Acessar</h2>
+<p>Entre em <a href="https://git.inteli.edu.br/">git.inteli.edu.br</a> com a conta institucional. O convite para um grupo ou repositório chega por e-mail.</p>
+<h2 id="s2">2. Conferir o Git</h2>
+<div class="cod"><div><span>Terminal</span><button type="button">Copiar</button></div><pre><code>git --version</code></pre></div>
+<p>Se o comando não for reconhecido, siga a <a href="../materiais/aula-01.html#s4">preparação da Aula 01</a>.</p>
+<div class="cod"><div><span>Identificação</span><button type="button">Copiar</button></div><pre><code>git config --global user.name "Seu Nome"
+git config --global user.email "seu@email"</code></pre></div>
+<h2 id="s3">3. Criar o repositório</h2>
+<ol><li>Na página inicial do GitLab, escolha <b>New project</b> e depois <b>Create blank project</b>.</li><li>Informe o nome e mantenha a visibilidade <b>Private</b>.</li><li>Marque a opção de iniciar com um README.</li></ol>
+<h2 id="s4">4. Criar a chave de acesso</h2>
+<ol><li>Abra as configurações do seu perfil e entre em <b>Access Tokens</b>.</li><li>Crie um token com data de expiração e os escopos <code>read_repository</code> e <code>write_repository</code>.</li><li>Copie o valor exibido, pois ele não será mostrado de novo.</li></ol>
+<div class="nota al"><b>O token equivale a uma senha</b>Não o coloque em arquivos, mensagens, commits ou pedidos ao agente. Se ele for exposto, revogue-o e crie outro.</div>
+<h2 id="s5">5. Clonar e enviar</h2>
+<p>Copie o endereço HTTPS no botão <b>Code</b> do projeto. Quando o terminal pedir a senha, use o token.</p>
+<div class="cod"><div><span>Terminal</span><button type="button">Copiar</button></div><pre><code>git clone ENDERECO_DO_PROJETO
+cd NOME_DO_PROJETO</code></pre></div>
+<p>Edite o README e registre a mudança:</p>
+<div class="cod"><div><span>Terminal</span><button type="button">Copiar</button></div><pre><code>git status
+git add README.md
+git commit -m "Atualiza o README"
+git push</code></pre></div>
+<p>Atualize a página do projeto e confira se o commit aparece.</p>
+<h2 id="erros">Erros comuns</h2>
+<div class="tab"><table><thead><tr><th scope="col">Sintoma</th><th scope="col">Causa provável</th><th scope="col">Correção</th></tr></thead><tbody><tr><td>Falha de autenticação</td><td>Token vencido, incorreto ou sem escopo de escrita</td><td>Criar um novo token e repetir o envio</td></tr><tr><td>Projeto não encontrado</td><td>Endereço incorreto ou falta de acesso</td><td>Conferir o endereço e pedir inclusão no grupo</td></tr><tr><td>Envio rejeitado</td><td>Há commits novos no servidor</td><td>Executar <code>git pull</code> e enviar novamente</td></tr></tbody></table></div>
+<p>Há também um <a href="https://afonsolelis.github.io/aulas/pages/home-tutorial-gitlab.html">tutorial em vídeo e com imagens</a> no acervo do Prof. Afonso Brandão.</p>
+</div>
+</main>
+</div>
+<footer><div class="larg"><p>Criado por Edson Melo de Souza para o Inteli.</p></div></footer>
+<script src="../js/aulas.js"></script>
+</body>
+</html>
